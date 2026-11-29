@@ -85,7 +85,7 @@ public class ProfileRecorder : MonoBehaviour
     {
         if (_firstShotLogged) return;
         _firstShotLogged = true;
-        Telemetry.Log("time_to_first_shot", ("seconds", Time.realtimeSinceStartup.ToString("0.0")), ("mode", Mode));
+        Telemetry.Log("time_to_first_shot", ("seconds", Mathf.Round(Time.realtimeSinceStartup * 10f) / 10f), ("mode", Mode));
     }
 
     /// <summary>The player left a running solo round from the HOME button.</summary>
@@ -96,7 +96,7 @@ public class ProfileRecorder : MonoBehaviour
         var score = ScoreManager.Instance;
         CountLocal(score, out int kills, out int deaths, out _);
         Telemetry.Log("round_end", ("result", "quit"), ("kills", kills), ("deaths", deaths),
-            ("duration", score != null ? score.MatchTime.ToString("0") : "0"), ("weapon", LocalWeapon()),
+            ("duration", score != null ? Mathf.RoundToInt(score.MatchTime) : 0), ("weapon", LocalWeapon()),
             ("arena", Arena), ("mode", Mode), ("tier", BotTierNow()));
     }
 
@@ -151,7 +151,7 @@ public class ProfileRecorder : MonoBehaviour
         bool won = IsLocalHumanRow(result.WinnerClientId, result.WinnerLocalPlayerIndex);
         bool solo = _match != null && _match.IsSoloSession;
         Telemetry.Log("round_end", ("result", won ? "won" : "lost"), ("kills", kills), ("deaths", deaths),
-            ("duration", score.MatchTime.ToString("0")), ("weapon", LocalWeapon()), ("arena", Arena),
+            ("duration", Mathf.RoundToInt(score.MatchTime)), ("weapon", LocalWeapon()), ("arena", Arena),
             ("mode", solo ? "solo" : "party"), ("tier", BotTierNow()));
 
         profile.stats.kills += kills;
