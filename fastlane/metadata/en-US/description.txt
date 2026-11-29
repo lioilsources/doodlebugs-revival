@@ -10,6 +10,6 @@ Doodlebugs Revival is a local-multiplayer biplane arcade shooter. Nearby iPhones
 - STALL AND RECOVER: let the engine die, flip, relight it - or double-tap the stick and the plane does it for you.
 - PICK A LOOK: ten hangar themes, from poster art to arcade neon.
 
-No ads, no in-app purchases, no data collection. Just planes.
+No ads, no in-app purchases, no account. Just planes.
 
 Playing together needs a second iPhone or iPad nearby. iPhones and Android phones do not play with each other.

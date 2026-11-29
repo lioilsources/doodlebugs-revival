@@ -39,7 +39,7 @@ against a training drone.
   the stick and the plane does it for you.
 - PICK A LOOK: ten hangar themes, from poster art to arcade neon.
 
-No ads, no in-app purchases, no data collection. Just planes.
+No ads, no in-app purchases, no account. Just planes.
 
 Playing together needs a second iPhone or iPad nearby. iPhones and
 Android phones do not play with each other.
@@ -53,8 +53,14 @@ biplane,dogfight,local multiplayer,couch,arcade,plane,shooter,retro,pixel,party,
 - Privacy Policy URL: https://lioilsources.github.io/doodlebugs-revival/privacy.html
 
 ## Privacy labels
-Data Not Collected. No analytics, no ads SDK, no accounts. Peer names in
-MultipeerConnectivity never leave the devices.
+Since v2.15 (UGS Analytics, Prompts/37) - Data Not Linked to You,
+no tracking:
+- Usage Data > Product Interaction - Analytics
+- Diagnostics > Other Diagnostic Data, Performance Data - Analytics
+- Identifiers > Device ID - Analytics (the UGS installation id)
+- Location > Coarse Location - Analytics (country from the IP)
+"Used to track you": No. No ads SDK, no accounts, no IDFA, no ATT prompt.
+Peer names in MultipeerConnectivity never leave the devices.
 
 ## Age rating
 Cartoon or Fantasy Violence: Infrequent/Mild. Multiplayer without

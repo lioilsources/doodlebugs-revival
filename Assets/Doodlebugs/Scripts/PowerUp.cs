@@ -371,7 +371,7 @@ public class PowerUp : NetworkBehaviour, IDamagable
                     break;
             }
             if (NetIsSupplyDrop.Value) ResolveDrop("taken");
-            Telemetry.Log("pickup", ("type", type));
+            Telemetry.Log("pickup", ("pickup_type", type));
 
             ulong owner = other.GetComponent<NetworkObject>() != null ? other.GetComponent<NetworkObject>().OwnerClientId : 0;
             bool isBot = pc != null && pc.IsBot;
