@@ -89,7 +89,8 @@ public class ScreenSetup : MonoBehaviour
 
     void ScaleBackground()
     {
-        if (background == null || cam == null) return;
+        // Home has no arena sprite yet: without this guard the NRE repeats every frame
+        if (background == null || background.sprite == null || cam == null) return;
 
         float camHeight = cam.orthographicSize * 2f;
         float camWidth = camHeight * cam.aspect;

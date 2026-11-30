@@ -46,6 +46,9 @@ public class StoreShotDirector : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Boot()
     {
+        // The simulator build is a development player: keep its error console off the shots
+        Debug.developerConsoleEnabled = false;
+        Debug.developerConsoleVisible = false;
         var go = new GameObject("StoreShotDirector");
         DontDestroyOnLoad(go);
         go.AddComponent<StoreShotDirector>();
@@ -225,7 +228,8 @@ public class StoreShotDirector : MonoBehaviour
 
     private void OnDeath(PlayerController victim, ulong killer, int killerIdx, bool credited, KillCause cause)
     {
-        if (_deathAt < 0f) _deathAt = Time.realtimeSinceStartup;
+        // Bursts only for real shoot-downs; crashes into the ground are many and dull
+        if (credited && _deathAt < 0f) _deathAt = Time.realtimeSinceStartup;
         Mark("boom");   // a recording gets its explosion sounds laid here
     }
 
