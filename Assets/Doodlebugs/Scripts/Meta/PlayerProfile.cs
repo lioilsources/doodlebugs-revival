@@ -16,7 +16,7 @@ using UnityEngine;
 /// </summary>
 public static class PlayerProfile
 {
-    public const int SchemaVersion = 1;
+    public const int SchemaVersion = 2;   // v2: service record (Prompts/37)
     public const string FileName = "profile.json";
 
     /// <summary>Lifetime counters of the local planes.</summary>
@@ -30,6 +30,36 @@ public static class PlayerProfile
         public int soloRounds;
         public int lanRounds;
         public float playSeconds;
+
+        // v2 (Prompts/37) - counted from the kill feed on this device
+        public int runsWon;
+        /// <summary>Rounds won without a single death.</summary>
+        public int flawlessRounds;
+        /// <summary>Most kills in a row without being shot down (spans rounds).</summary>
+        public int bestStreak;
+        public int humanKills;
+        /// <summary>Kills of combat bots per tier (Rookie, Pilot, Ace, Baron).</summary>
+        public int[] botKills = new int[BotTier.Count];
+        /// <summary>Kills by ramming or slamming the enemy into the ground.</summary>
+        public int rams;
+    }
+
+    /// <summary>One earned medal: key from ServiceRecord.Medals, class 1..3.</summary>
+    [Serializable]
+    public class MedalState
+    {
+        public string key;
+        public int cls;
+    }
+
+    /// <summary>Service record (Prompts/37): points, rank reached, medals.</summary>
+    [Serializable]
+    public class Record
+    {
+        public int points;
+        /// <summary>Highest rank announced; ServiceRecord.Evaluate keeps it in step.</summary>
+        public int rank;
+        public List<MedalState> medals = new List<MedalState>();
     }
 
     [Serializable]
@@ -57,6 +87,7 @@ public static class PlayerProfile
         public Stats stats = new Stats();
         public Settings settings = new Settings();
         public Solo solo = new Solo();
+        public Record record = new Record();
         /// <summary>Unix seconds (UTC) of the first finished round; 0 = none yet.
         /// Gates analytics start and, later, permission prompts.</summary>
         public long firstSuccessAt;
@@ -183,19 +214,21 @@ public static class PlayerProfile
         }
     }
 
-    // One switch per schema bump. v1 is the first version, so nothing to do yet.
+    // One step per schema bump, oldest first. Files written before
+    // schemaVersion existed deserialize as 0 and take every step.
     private static void Migrate(Data data)
     {
-        switch (data.schemaVersion)
+        if (data.schemaVersion >= SchemaVersion) return;
+        Sanitize(data);
+        if (data.schemaVersion < 2)
         {
-            case SchemaVersion:
-                break;
-            default:
-                // Files written before schemaVersion existed deserialize as 0.
-                data.schemaVersion = SchemaVersion;
-                _dirty = true;
-                break;
+            // v2: service record. Backfill points from the v1 counters and
+            // award what they already earn, silently (no banner at boot).
+            data.record.points = ServiceRecord.BackfillPoints(data.stats);
+            ServiceRecord.Evaluate(data);
         }
+        data.schemaVersion = SchemaVersion;
+        _dirty = true;
     }
 
     // JsonUtility leaves missing objects null when the file omits them.
@@ -205,6 +238,15 @@ public static class PlayerProfile
         data.settings ??= new Settings();
         data.solo ??= new Solo();
         data.solo.lastResults ??= new List<int>();
+        data.record ??= new Record();
+        data.record.medals ??= new List<MedalState>();
+        if (data.stats.botKills == null || data.stats.botKills.Length != BotTier.Count)
+        {
+            var kills = new int[BotTier.Count];
+            if (data.stats.botKills != null)
+                Array.Copy(data.stats.botKills, kills, Mathf.Min(kills.Length, data.stats.botKills.Length));
+            data.stats.botKills = kills;
+        }
     }
 
     // PlayerPrefs settings that predate the profile (Prompts/26).

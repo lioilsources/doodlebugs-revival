@@ -132,6 +132,7 @@ public class GameSetup : MonoBehaviour
         MenuCanvas.Create();
         HangarScreen.Create();
         SettingsOverlay.Create();
+        ServiceRecordScreen.Create();   // Prompts/37
 
         FlightTuning.Boot();
         WeaponProfile.Validate();
