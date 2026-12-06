@@ -1212,7 +1212,7 @@ public class PlayerController : NetworkBehaviour, IDamagable
 
     /// <summary>Every client: a plane died (victim = this plane, killer
     /// clientId, killer index, credited, cause). The service record counts
-    /// local kills from it (Prompts/37).</summary>
+    /// local kills from it (Prompts/38).</summary>
     public static event System.Action<PlayerController, ulong, int, bool, KillCause> KillReported;
 
     /// <summary>

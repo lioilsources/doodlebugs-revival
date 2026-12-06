@@ -12,7 +12,7 @@ using UnityEngine;
 /// per-device round telemetry (Prompts/27 §11: round_start, round_end,
 /// time_to_first_shot). Created at runtime, no scene wiring.
 ///
-/// Service record (Prompts/37): kills are read from the kill feed
+/// Service record (Prompts/38): kills are read from the kill feed
 /// (<see cref="PlayerController.KillReported"/>, every client) so the victim's
 /// tier is known; they are held for the round and committed with the stats at
 /// round end, then <see cref="ServiceRecord.Evaluate"/> announces promotions
@@ -202,7 +202,7 @@ public class ProfileRecorder : MonoBehaviour
         else profile.stats.lanRounds++;
         profile.stats.playSeconds += score.MatchTime;
 
-        // Service record (Prompts/37). A round that ends the run was won by
+        // Service record (Prompts/38). A round that ends the run was won by
         // the run winner, so the run is ours exactly when this round is.
         bool flawless = won && deaths == 0;
         bool runWon = won && _match != null && _match.IsRunOver;
@@ -229,7 +229,7 @@ public class ProfileRecorder : MonoBehaviour
         if (awards.Count > 0) StartCoroutine(Announce(awards));
     }
 
-    // --- service record (Prompts/37) ------------------------------------------------
+    // --- service record (Prompts/38) ------------------------------------------------
 
     private void ResetRoundRecord()
     {

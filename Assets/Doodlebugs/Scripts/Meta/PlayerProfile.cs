@@ -16,7 +16,7 @@ using UnityEngine;
 /// </summary>
 public static class PlayerProfile
 {
-    public const int SchemaVersion = 2;   // v2: service record (Prompts/37)
+    public const int SchemaVersion = 2;   // v2: service record (Prompts/38)
     public const string FileName = "profile.json";
 
     /// <summary>Lifetime counters of the local planes.</summary>
@@ -31,7 +31,7 @@ public static class PlayerProfile
         public int lanRounds;
         public float playSeconds;
 
-        // v2 (Prompts/37) - counted from the kill feed on this device
+        // v2 (Prompts/38) - counted from the kill feed on this device
         public int runsWon;
         /// <summary>Rounds won without a single death.</summary>
         public int flawlessRounds;
@@ -52,7 +52,7 @@ public static class PlayerProfile
         public int cls;
     }
 
-    /// <summary>Service record (Prompts/37): points, rank reached, medals.</summary>
+    /// <summary>Service record (Prompts/38): points, rank reached, medals.</summary>
     [Serializable]
     public class Record
     {

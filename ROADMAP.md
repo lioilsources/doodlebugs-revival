@@ -291,7 +291,7 @@ funnel L1→L5 ≥ 60 %; D1 ≥ 30 %.
   skiny jsou jediná kosmetika, kterou nelze vyhrát.
 - **Sbírka** (`Scripts/UI/CollectionScreen.cs`): tvary 15, skiny 50, zbraně
   8, % dokončení, badge NEW, náhled combo = existující picker karty.
-- **Služební záznam pilota** (`Scripts/UI/ServiceRecordScreen.cs`, přání
+- **Služební záznam pilota** `[wip]` (Prompts/38; `Scripts/UI/ServiceRecordScreen.cs`, přání
   hráče z Google Play, e-mail 2026-12-05: achievementy, cloud save, medaile,
   vyznamenání, služební záznam, statistiky, vojenské hodnosti):
   - **Hodnosti** podle služebních bodů (kills, vyhraná kola, odehrané běhy;

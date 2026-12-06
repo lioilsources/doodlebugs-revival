@@ -1,10 +1,13 @@
 # Pilot Service Record — ranks, medals, statistics
 
-Status (2026-12-05): **wave 1 (local record) implemented on
-`feat/service-record`.** Compiled with the licence-free Roslyn check (0
-errors); never run in Unity, no device pass. Wave 2 (Play Games / Game
-Center mirror) and wave 3 (cloud save) are open and need owner console work
-first (§5).
+Status (2026-12-06): **wave 1 (local record) merged in #75; wave 1b (rank
+insignia) on `feat/rank-insignia`.** Compiled with the licence-free Roslyn
+check (0 errors); never run in Unity, no device pass. Wave 2 (Play Games /
+Game Center mirror) and wave 3 (cloud save) are open and need owner console
+work first (§5).
+
+Numbering: written as plan 37, renumbered to 38 on 2026-12-06 because PR #73
+already claims `Prompts/37-CLAUDE-PLAN-telemetry-ugs.md`.
 
 Origin: player feedback from Google Play (e-mail 2026-12-05) asking for
 "Google Play achievements and cloud save, medals and decorations, military
@@ -34,7 +37,7 @@ ROADMAP Phase 4 item "Služební záznam pilota", decision D10. The owner chose
 | `Scripts/UI/ServiceRecordScreen.cs` | MenuCanvas overlay: rank + progress, nine stat rows, 5×2 medal grid, tap = description + progress |
 | `Scripts/UI/HangarScreen.cs` | Medal button (48×48) in the hangar top bar and on Home left of the gear; dot while an award is unseen |
 | `Scripts/UI/BannerOverlay.cs` | Best fit 20–44 so long localised callouts fit |
-| `Scripts/UI/UiSprites.cs` | `Medal` glyph |
+| `Scripts/UI/UiSprites.cs` | `Medal` glyph; `RankInsignia(rank)` (wave 1b) |
 | `Scripts/GameState/GameSetup.cs` | `ServiceRecordScreen.Create()` |
 | `Resources/Localization/*.txt` | 53 keys `record.*`, `rank.*`, `medal.*` in all 45 catalogues |
 
@@ -80,9 +83,20 @@ ROADMAP Phase 4 item "Služební záznam pilota", decision D10. The owner chose
   project (cloud project id). Then: `com.unity.services.core`,
   `authentication` (anonymous), `cloudsave`; save `profile.json` on the same
   save points, merge on load by max of every counter.
-- Rank badge next to the player's name in the hangar and results (needs a
-  free spot in the plan-30 layout).
-- Insignia art (pips/crowns per rank) instead of the plain rank name.
+- Rank badge next to *other* pilots' names in a LAN party (roster, results).
+  Needs the rank on the wire: a `PlayerController` NetworkVariable written
+  by the owner (cosmetic, so owner-write is acceptable), or a field in the
+  existing hello/appearance RPC. Not started.
+
+### Wave 1b - rank insignia (done on `feat/rank-insignia`)
+
+Procedural glyphs in `UiSprites.RankInsignia(rank)`, our own system (no real
+army's insignia): Cadet = chevron, 2nd Lt / Lt / Captain = 1 / 2 / 3 diamond pips (bars read as a
+menu or pause icon on a button),
+Major / Lt Col / Colonel = 1 / 2 / 3 stars, Brigadier General = a star in an
+open wreath. Shown left of the rank name on the record screen and as the
+icon of the record button (hangar top bar, Home); `MarkUnseen` now fires on
+every award so a promotion swaps the button glyph at once.
 
 ## 6. Verification
 
@@ -97,3 +111,5 @@ ROADMAP Phase 4 item "Služební záznam pilota", decision D10. The owner chose
    seam above); warm-up kills are not.
 6. Device: record screen on an iPhone mini - no text under 12 pt, nothing
    clipped in de / ru / ja.
+7. Wave 1b: all eight insignia readable at 36 px on the record button in
+   every UI theme (Flight Lab or a hand-edited `record.points`).
