@@ -280,6 +280,20 @@ public static class UiSprites
         return d < rim && d > 0.12f;
     });
 
+    /// <summary>Medal glyph (service record, Prompts/37): a ribbon over a disc.</summary>
+    public static Sprite Medal => _medal != null ? _medal : _medal = Glyph((x, y) =>
+    {
+        // ribbon: a V from the top edge down to the disc
+        bool ribbon = y > 0.5f && y < 0.92f && Mathf.Abs(x - 0.5f) < 0.06f + (y - 0.5f) * 0.42f
+                      && Mathf.Abs(x - 0.5f) > (y - 0.5f) * 0.42f - 0.08f;
+        float dx = x - 0.5f, dy = y - 0.34f;
+        float d = Mathf.Sqrt(dx * dx + dy * dy);
+        bool disc = d < 0.26f && !(d > 0.17f && d < 0.20f);   // disc with an engraved ring
+        return ribbon || disc;
+    });
+
+    private static Sprite _medal;
+
     private static float SegDist(float x, float y, float ax, float ay, float bx, float by)
     {
         float vx = bx - ax, vy = by - ay;
