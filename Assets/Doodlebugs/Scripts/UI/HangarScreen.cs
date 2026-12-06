@@ -1119,7 +1119,7 @@ public class HangarScreen : MonoBehaviour
 
     // Bot = a combat bot in a LAN party (Prompts/27 WP6): its own pill, always
     // READY; Client is then its participant id, LocalIdx its seat index.
-    private struct Pilot { public ulong Client; public int LocalIdx; public bool Bot; public string Name; public int Model, Skin; }
+    private struct Pilot { public ulong Client; public int LocalIdx; public bool Bot; public string Name; public int Model, Skin, Rank; }
 
     private static List<Pilot> RosterDevices()
     {
@@ -1145,6 +1145,7 @@ public class HangarScreen : MonoBehaviour
                     Name = p.DisplayName,
                     Model = ba != null ? ba.NetModelId.Value : 0,
                     Skin = ba != null ? ba.NetSkinId.Value : 0,
+                    Rank = -1,
                 });
                 continue;
             }
@@ -1159,6 +1160,7 @@ public class HangarScreen : MonoBehaviour
                 Name = string.IsNullOrEmpty(n) ? $"P{p.OwnerClientId + 1}" : n,
                 Model = a != null ? a.NetModelId.Value : 0,
                 Skin = a != null ? a.NetSkinId.Value : 0,
+                Rank = p.NetRank.Value,   // -1 until the owner publishes it
             });
         }
         // Humans first, bots after, each group in plane order
@@ -1176,7 +1178,7 @@ public class HangarScreen : MonoBehaviour
 
         var sig = new System.Text.StringBuilder();
         foreach (var p in pilots) sig.Append(p.Client).Append(':').Append(p.Model).Append(':').Append(p.Skin)
-            .Append(':').Append(_readyClients.Contains(p.Client)).Append(p.Name).Append('|');
+            .Append(':').Append(_readyClients.Contains(p.Client)).Append(':').Append(p.Rank).Append(p.Name).Append('|');
         sig.Append(_mode);
         string s = sig.ToString();
         if (!force && s == _rosterSignature) return;
@@ -1216,6 +1218,18 @@ public class HangarScreen : MonoBehaviour
             var tle = thumb.gameObject.AddComponent<LayoutElement>();
             tle.preferredWidth = 32f;
             tle.preferredHeight = 32f;
+
+            if (p.Rank >= 0)   // Prompts/38: rank insignia on the thumbnail's corner (no width cost)
+            {
+                var chip = Ui.Sprite(thumb, "RankChip", UiSprites.Disc);
+                chip.color = UiTheme.Frame;
+                chip.raycastTarget = false;
+                Ui.Place(chip.rectTransform, new Vector2(1f, 0f), new Vector2(0.5f, 0.5f), new Vector2(-2f, 2f), new Vector2(20f, 20f));
+                var ins = Ui.Sprite(chip.rectTransform, "Rank", UiSprites.RankInsignia(p.Rank));
+                ins.color = UiTheme.FrameText;
+                ins.raycastTarget = false;
+                Ui.Inset(ins.rectTransform, 2, 2, 2, 2);
+            }
 
             var col = Ui.Node(pill, "Text");
             col.sizeDelta = new Vector2(60f, 32f);
