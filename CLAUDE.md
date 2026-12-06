@@ -113,7 +113,7 @@ the relevant one before touching flight, weapons or hangar UI. Summary:
   into a turn adds up to 15 % turn rate; the meter rewards motion and leaks,
   a held pose earns nothing. `tools/flight/lean_sim.py --check` guards the
   numbers (mirror of the future `Flight/LeanModel.cs`).
-- **Plan 38 (`[wip]`, waves 1-1b implemented):** pilot service record - ranks,
+- **Plan 38 (`[wip]`, waves 1-1c implemented):** pilot service record - ranks,
   medals, stats over `PlayerProfile` v2 (`Meta/ServiceRecord.cs`,
   `UI/ServiceRecordScreen.cs`); `Prompts/38-CLAUDE-PLAN-service-record.md`.
   Medal keys are append-only (future store achievement ids).

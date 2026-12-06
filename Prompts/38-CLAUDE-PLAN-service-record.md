@@ -1,7 +1,8 @@
 # Pilot Service Record — ranks, medals, statistics
 
-Status (2026-12-06): **wave 1 (local record) merged in #75; wave 1b (rank
-insignia) on `feat/rank-insignia`.** Compiled with the licence-free Roslyn
+Status (2026-12-06): **waves 1 (local record, #75) and 1b (rank insignia,
+#76) merged; wave 1c (rank on the wire) on `feat/rank-on-wire`.**
+Compiled with the licence-free Roslyn
 check (0 errors); never run in Unity, no device pass. Wave 2 (Play Games /
 Game Center mirror) and wave 3 (cloud save) are open and need owner console
 work first (§5).
@@ -83,12 +84,11 @@ ROADMAP Phase 4 item "Služební záznam pilota", decision D10. The owner chose
   project (cloud project id). Then: `com.unity.services.core`,
   `authentication` (anonymous), `cloudsave`; save `profile.json` on the same
   save points, merge on load by max of every counter.
-- Rank badge next to *other* pilots' names in a LAN party (roster, results).
-  Needs the rank on the wire: a `PlayerController` NetworkVariable written
-  by the owner (cosmetic, so owner-write is acceptable), or a field in the
-  existing hello/appearance RPC. Not started.
+- Rank on the results / podium lines: they are plain `GameHUD` text and
+  `GameHUD` stops growing (ROADMAP §3.9); wait for the results sequence of
+  Phase 2 to move into its own class.
 
-### Wave 1b - rank insignia (done on `feat/rank-insignia`)
+### Wave 1b - rank insignia (merged in #76)
 
 Procedural glyphs in `UiSprites.RankInsignia(rank)`, our own system (no real
 army's insignia): Cadet = chevron, 2nd Lt / Lt / Captain = 1 / 2 / 3 diamond pips (bars read as a
@@ -97,6 +97,16 @@ Major / Lt Col / Colonel = 1 / 2 / 3 stars, Brigadier General = a star in an
 open wreath. Shown left of the rank name on the record screen and as the
 icon of the record button (hangar top bar, Home); `MarkUnseen` now fires on
 every award so a promotion swaps the button glyph at once.
+
+### Wave 1c - rank on the wire (on `feat/rank-on-wire`)
+
+`PlayerController.NetRank` (`sbyte`, -1 = unknown, owner-write: cosmetic,
+a forged rank buys nothing). `PlayerController.PublishLocalRank()` writes
+the profile rank to every human plane the device owns, on spawn and after
+`ProfileRecorder` evaluates a round. The hangar roster draws the insignia
+on a 20 px chip over the plane thumbnail's corner (no width cost with four
+pilots); bots and unknown ranks show none. Adding a NetworkVariable changes
+the spawn payload: mixed-version LAN parties are not supported anyway.
 
 ## 6. Verification
 
@@ -113,3 +123,5 @@ every award so a promotion swaps the button glyph at once.
    clipped in de / ru / ja.
 7. Wave 1b: all eight insignia readable at 36 px on the record button in
    every UI theme (Flight Lab or a hand-edited `record.points`).
+8. Wave 1c, ParrelSync: the clone's roster pill shows the host's insignia
+   and vice versa; a promotion appears in the next hangar.
