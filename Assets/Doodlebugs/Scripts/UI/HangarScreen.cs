@@ -274,7 +274,7 @@ public class HangarScreen : MonoBehaviour
         _homePill.bg.raycastTarget = true;
         Ui.Press(_homePill.bg, SoloControls.LeaveToHome);
 
-        _recordButtons.Add(RecordButton(_topRow, null));   // Prompts/37
+        _recordButtons.Add(RecordButton(_topRow, null));   // Prompts/38
 
         var gear = Ui.Card(_topRow, "Settings", UiTheme.Frame, 24f, 4f);
         gear.Root.sizeDelta = new Vector2(48f, 48f);
@@ -287,13 +287,15 @@ public class HangarScreen : MonoBehaviour
         Ui.Press(gear.Face, () => SettingsOverlay.Instance?.Open());
     }
 
-    // --- service record button (Prompts/37) ------------------------------------------
+    // --- service record button (Prompts/38) ------------------------------------------
 
-    private readonly System.Collections.Generic.List<GameObject> _recordButtons = new System.Collections.Generic.List<GameObject>();
+    private readonly System.Collections.Generic.List<(GameObject dot, Image icon)> _recordButtons =
+        new System.Collections.Generic.List<(GameObject dot, Image icon)>();
 
-    /// <summary>Medal icon card that opens the service record, with a dot
-    /// while an award is unseen. Inside a layout group when pos is null.</summary>
-    private static GameObject RecordButton(Transform parent, Vector2? pos)
+    /// <summary>The pilot's own rank insignia on a card that opens the service
+    /// record, with a dot while an award is unseen. Inside a layout group when
+    /// pos is null.</summary>
+    private static (GameObject dot, Image icon) RecordButton(Transform parent, Vector2? pos)
     {
         var card = Ui.Card(parent, "ServiceRecord", UiTheme.Frame, 24f, 4f);
         if (pos.HasValue)
@@ -307,21 +309,26 @@ public class HangarScreen : MonoBehaviour
             le.preferredWidth = 48f;
             le.preferredHeight = 48f;
         }
-        var icon = Ui.Sprite(card.Face.transform, "Icon", UiSprites.Medal);
+        var icon = Ui.Sprite(card.Face.transform, "Icon", UiSprites.RankInsignia(PlayerProfile.Current.record.rank));
         icon.color = UiTheme.FrameText;
-        Ui.Inset(icon.rectTransform, 8, 8, 8, 8);
+        Ui.Inset(icon.rectTransform, 6, 6, 6, 6);
         var dot = Ui.Sprite(card.Root, "Unseen", UiSprites.Disc);
         dot.color = UiTheme.Highlight;
         Ui.Place(dot.rectTransform, new Vector2(1f, 1f), new Vector2(0.5f, 0.5f), new Vector2(-6f, -6f), new Vector2(14f, 14f));
         dot.gameObject.SetActive(ServiceRecordScreen.HasUnseen);
         Ui.Press(card.Face, () => ServiceRecordScreen.Instance?.Open());
-        return dot.gameObject;
+        return (dot.gameObject, icon);
     }
 
+    /// <summary>Dot and insignia follow the record (a promotion swaps the glyph).</summary>
     private void RefreshRecordDots()
     {
-        foreach (var dot in _recordButtons)
+        var insignia = UiSprites.RankInsignia(PlayerProfile.Current.record.rank);
+        foreach (var (dot, icon) in _recordButtons)
+        {
             if (dot != null) dot.SetActive(ServiceRecordScreen.HasUnseen);
+            if (icon != null) icon.sprite = insignia;
+        }
     }
 
     private void BuildHero()
@@ -488,7 +495,7 @@ public class HangarScreen : MonoBehaviour
         icon.color = UiTheme.FrameText;
         Ui.Inset(icon.rectTransform, 8, 8, 8, 8);
         Ui.Press(gear.Face, () => SettingsOverlay.Instance?.Open());
-        _recordButtons.Add(RecordButton(_boot, new Vector2(-72f, -8f)));   // Prompts/37, left of the gear
+        _recordButtons.Add(RecordButton(_boot, new Vector2(-72f, -8f)));   // Prompts/38, left of the gear
 
         var ver = Ui.Text(_boot, "Version", Doodlebugs.UI.ConnectionUI.GameVersion, UiTheme.Body, 13,
             UiTheme.WithAlpha(UiTheme.OnBackdrop, 0.6f), TextAnchor.MiddleCenter);

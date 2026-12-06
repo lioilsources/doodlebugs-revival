@@ -49,7 +49,7 @@ public class BannerOverlay : MonoBehaviour
         _text.font = UiTheme.Display;
         _text.fontSize = 44;
         _text.alignment = TextAnchor.MiddleCenter;
-        // Long localised callouts (PROMOTED: LIEUTENANT COLONEL, Prompts/37)
+        // Long localised callouts (PROMOTED: LIEUTENANT COLONEL, Prompts/38)
         // shrink to fit instead of running off the screen.
         _text.horizontalOverflow = HorizontalWrapMode.Wrap;
         _text.verticalOverflow = VerticalWrapMode.Truncate;

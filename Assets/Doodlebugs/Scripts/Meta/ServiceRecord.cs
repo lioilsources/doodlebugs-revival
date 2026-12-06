@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// The pilot's service record (Prompts/37): service points, ranks and medals
+/// The pilot's service record (Prompts/38): service points, ranks and medals
 /// over <see cref="PlayerProfile"/>. Pure rules - no UI, no networking.
 /// Purely cosmetic: nothing here unlocks anything gameplay-relevant
 /// (ROADMAP §3.4). The local definitions are the single source; Game Center /
@@ -14,7 +14,7 @@ using UnityEngine;
 /// </summary>
 public static class ServiceRecord
 {
-    // --- service points (Prompts/37 D2, ROADMAP D10) ---------------------------------
+    // --- service points (Prompts/38 D2, ROADMAP D10) ---------------------------------
 
     public const int PointsPerHumanKill = 10;
     /// <summary>Per bot tier (Rookie, Pilot, Ace, Baron): farming Rookies is slow.</summary>

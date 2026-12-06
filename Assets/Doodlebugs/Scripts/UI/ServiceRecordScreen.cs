@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// The pilot's service record (Prompts/37): rank with progress to the next,
+/// The pilot's service record (Prompts/38): rank with progress to the next,
 /// lifetime statistics, and the medal grid. Its own class on the MenuCanvas
 /// (ROADMAP §3.9, GameHUD stops growing); opened from the medal button in the
 /// hangar top bar and on Home. Rebuilt on every open - the numbers change
@@ -20,9 +20,10 @@ public class ServiceRecordScreen : MonoBehaviour
 
     public static event System.Action UnseenChanged;
 
+    /// <summary>An award arrived: show the dot. Raised on every award, not
+    /// only the first, so listeners also pick up a new rank insignia.</summary>
     public static void MarkUnseen()
     {
-        if (HasUnseen) return;
         HasUnseen = true;
         UnseenChanged?.Invoke();
     }
@@ -134,12 +135,17 @@ public class ServiceRecordScreen : MonoBehaviour
         int points = data.record.points;
         int rank = ServiceRecord.RankFor(points);
 
+        var insignia = Ui.Sprite(face, "Insignia", UiSprites.RankInsignia(rank));
+        insignia.color = UiTheme.Ink;
+        Ui.Place(insignia.rectTransform, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(20f, -58f), new Vector2(52f, 52f));
+
+        const float textLeft = 20f + 52f + 10f;
         var rankName = Ui.Text(face, "Rank", Loc.Upper(ServiceRecord.RankName(rank)), UiTheme.Display, 24, UiTheme.Ink);
-        Ui.TopBand(rankName.rectTransform, 58f, 34f, 20f, CardW - 20f - LeftW);
+        Ui.TopBand(rankName.rectTransform, 58f, 34f, textLeft, CardW - 20f - LeftW);
         FitOneLine(rankName);
 
         var pts = Ui.Text(face, "Points", Loc.F("record.points", points), UiTheme.Label, 14, UiTheme.TextDim);
-        Ui.TopBand(pts.rectTransform, 92f, 20f, 20f, CardW - 20f - LeftW);
+        Ui.TopBand(pts.rectTransform, 92f, 20f, textLeft, CardW - 20f - LeftW);
         FitOneLine(pts);
 
         var bar = Ui.Bar(face, "Progress", ServiceRecord.RankProgress(points), UiTheme.BarFill, UiTheme.PaperDim);
