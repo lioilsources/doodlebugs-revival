@@ -13,37 +13,53 @@
 | T4 | Crash reporting | Not in this PR. On Unity 6 it is the engine's Diagnostics service (Project Settings → Services → Diagnostics), not a package. Switch it on after linking (§2, step 4). | owner |
 | T5 | Package | `com.unity.services.analytics` 6.3.0, which pulls in `com.unity.services.core` and `com.unity.modules.unitywebrequest`. Unity resolves them and rewrites `packages-lock.json` on the first open or CI build. | Claude |
 
-## 2. Owner: linking the UGS project (one-time, about 15 min)
+## 2. Console checklist, steps 1-8 (2026-12-08)
 
-1. Go to **cloud.unity.com** and sign in with the Unity ID that owns the licence.
-   - Pick the organisation, or create one.
-   - Under **Projects → Create project**, name it "Doodlebugs Revival".
-2. Open the project in Unity 6000.3.13f1. The Hub licence must work; on the dev Mac it was broken on 2026-11-13, so use the Mac Mini if needed.
-   - Go to **Edit → Project Settings → Services**.
-   - Pick the organisation, then **Use an existing Unity project ID** → "Doodlebugs Revival" → **Link**.
-   - Unity writes `cloudProjectId`, `projectName` and `organizationId` into `ProjectSettings/ProjectSettings.asset`.
-   - **Commit that change.** CI builds read it from git, and without it the build sends nothing.
-3. In the dashboard, under **Analytics → Overview**, finish the first-run wizard.
-   - The "Analytics SDK: 5.0 or later" option is correct for 6.x.
-   - Nothing about consent needs configuring: the SDK only collects after `StartDataCollection`, which the game calls.
-4. Optional, recommended: in **Project Settings → Services → Diagnostics**, switch on crash and exception reporting. This is T4, and it needs the link from step 2.
-5. In **Analytics → Event Manager**, create the custom events below with their parameters.
-   - Events and parameters not defined there arrive as *invalid* and do not show in reports.
-   - In UGS a parameter is shared across events and has one type. Create each parameter once, then attach it to every event that uses it.
-6. Check that it works with a TestFlight or Firebase build:
-   - play one round;
-   - within about 15 min the events appear under **Analytics → Event Browser**.
+Everything that waits on a web console, for this plan, PR #72 (IAP) and
+plan 38 waves 2-3 (store achievements, cloud save). Claude does the clicking
+in the owner's Chrome once the owner has signed in; **the owner signs in,
+accepts agreements and confirms anything irreversible** (marked ⚠). Steps
+without a console (2, 4) are a commit by Claude - the Unity Editor is not
+needed for the project link.
 
-The UGS project ID is not a secret. Its free tier covers this game easily.
+| # | Where | What | Unblocks |
+|---|---|---|---|
+| 1 | cloud.unity.com | Create the project "Doodlebugs Revival" in the owner's organisation; note project id + organisation id | #73, wave 3 |
+| 2 | git | Write `cloudProjectId`, `projectName`, `organizationId` into `ProjectSettings/ProjectSettings.asset` and commit (what the Editor's Services → Link would write) | #73 |
+| 3 | cloud.unity.com → Analytics | First-run wizard ("SDK 5.0 or later"); Event Manager: every parameter once with its type, then the events of §4 | #73 |
+| 4 | git + cloud.unity.com → Diagnostics | `m_EnableCloudDiagnosticsReporting: 1` in `UnityConnectSettings.asset`; check crash reports are on in the dashboard (T4) | crash data |
+| 5 | appstoreconnect.apple.com | **App Privacy** from `marketing/appstore.md`; **In-App Purchases**: the 5 non-consumables of #72 (ids and prices in #72); **Game Center**: enable for the app, create the 28 achievements of §2.1. ⚠ Paid Apps agreement + banking/tax = owner only | #72, wave 2 iOS |
+| 6 | play.google.com/console | **Data safety** from `marketing/playstore.md`; **In-app products**: the same 5; **Play Games Services**: create the configuration (links a Google Cloud project, OAuth client for `com.ol1n.doodlebugsRevival` with the upload + Play signing SHA-1), the 28 achievements, testers. ⚠ Publishing the Play Games configuration freezes the achievement list (ids can't be deleted) - owner confirms | #72, wave 2 Android |
+| 7 | cloud.unity.com | Enable **Authentication** (anonymous) and **Cloud Save** for the project | wave 3 |
+| 8 | TestFlight / Firebase build | One round → events in Analytics → Event Browser within ~15 min; sandbox / licence-tester purchase of one pack; restore | sign-off |
+
+Notes:
+- Google Play is the company (organisation) account: straight to
+  production, no closed-test requirement.
+- The UGS project id is not a secret. Apple Team ID, Issuer/Key ids and the
+  Play Games OAuth client id are kept out of this repo (public): CI secrets
+  or `.env`.
+- Play assigns its own achievement ids (`CgkI…`); the mapping
+  `medal_<key>_<class>` → Play id goes into a generated
+  `GPGSIds`-style resource in wave 2, not into this doc.
+
+### 2.1 Achievements (plan 38, ids = `medal_<key>_<class>`)
+
+28 achievements: `medal_wings_1`, and `_1/_2/_3` (bronze / silver / gold)
+for victory, ace, untouchable, campaign, champion, baron, squadron, nerve,
+service. Names and descriptions in en + cs from the `medal.*` catalogue
+keys (other languages later); icon = the medal glyph tinted per class,
+512×512 (Play) / 1024×1024 (Game Center), generated by a script in wave 2.
+Points (Game Center, 1000 max): bronze 10, silver 25, gold 50, wings 10 →
+10 + 9 × 85 = 775.
 
 ## 3. Owner: store paperwork (blocks submission, not TestFlight)
 
-- **App Store Connect → App Privacy:** the old answer was "Data Not Collected". Replace it with the list in `marketing/appstore.md` §Privacy labels.
-- **Play Console → Data safety:** use the list in `marketing/playstore.md`.
 - **Privacy policy:** `docs/privacy.html` is updated in this PR and goes live on GitHub Pages when the PR merges. Review the wording; the legal call is yours (S12).
 - **Store descriptions:** "no data collection" is now false.
   - The en-* files say "no account" instead.
   - The other 41 languages still carry the translated claim and must be fixed in WP8 before submission.
+- App Privacy and Data safety moved to §2 steps 5 and 6.
 
 ## 4. Events
 
