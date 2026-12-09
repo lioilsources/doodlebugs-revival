@@ -25,7 +25,13 @@ needed for the project link.
 Progress (2026-12-09): **steps 1-3 done.** The existing UGS project
 "Doodlebugs" (organisation `lioilgames`) is linked in `ProjectSettings.asset`;
 the 45 custom parameters and the 47 custom events of §4 exist in the
-`production` environment and are enabled. Step 4 onwards is open.
+`production` environment and are enabled. Step 4: crash reporting is
+switched on by hand in `UnityConnectSettings.asset`
+(`m_EnableCloudDiagnosticsReporting: 1`) - confirm it in the Editor on the
+Mac Mini (Project Settings → Services → Diagnostics), Unity may want the
+6.2+ "Diagnostics data" toggle too. The dashboard banner "projects don't
+have data settings configured" (Developer Data, per project) is the
+owner's call. Steps 5-8 are open.
 
 | # | Where | What | Unblocks |
 |---|---|---|---|
