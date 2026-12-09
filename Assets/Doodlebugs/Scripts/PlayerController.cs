@@ -1207,7 +1207,13 @@ public class PlayerController : NetworkBehaviour, IDamagable
     {
         GameHUD.Instance?.PushKillFeed(victimClientId, victimLocalIdx,
             killerClientId, killerLocalIdx, hasKiller, (KillCause)cause);
+        KillReported?.Invoke(this, killerClientId, killerLocalIdx, hasKiller, (KillCause)cause);
     }
+
+    /// <summary>Every client: a plane died (victim = this plane, killer
+    /// clientId, killer index, credited, cause). The service record counts
+    /// local kills from it (Prompts/38).</summary>
+    public static event System.Action<PlayerController, ulong, int, bool, KillCause> KillReported;
 
     /// <summary>
     /// Get fallback spawn position when CloudManager is not available.

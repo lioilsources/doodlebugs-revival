@@ -49,7 +49,13 @@ public class BannerOverlay : MonoBehaviour
         _text.font = UiTheme.Display;
         _text.fontSize = 44;
         _text.alignment = TextAnchor.MiddleCenter;
-        _text.horizontalOverflow = HorizontalWrapMode.Overflow;
+        // Long localised callouts (PROMOTED: LIEUTENANT COLONEL, Prompts/38)
+        // shrink to fit instead of running off the screen.
+        _text.horizontalOverflow = HorizontalWrapMode.Wrap;
+        _text.verticalOverflow = VerticalWrapMode.Truncate;
+        _text.resizeTextForBestFit = true;
+        _text.resizeTextMinSize = 20;
+        _text.resizeTextMaxSize = 44;
         _text.raycastTarget = false;
         var shadow = r.gameObject.AddComponent<Shadow>();
         var bs = UiTheme.BackdropShadow;

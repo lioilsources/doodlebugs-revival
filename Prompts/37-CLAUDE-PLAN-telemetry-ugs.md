@@ -22,6 +22,11 @@ accepts agreements and confirms anything irreversible** (marked ⚠). Steps
 without a console (2, 4) are a commit by Claude - the Unity Editor is not
 needed for the project link.
 
+Progress (2026-12-09): **steps 1-3 done.** The existing UGS project
+"Doodlebugs" (organisation `lioilgames`) is linked in `ProjectSettings.asset`;
+the 45 custom parameters and the 47 custom events of §4 exist in the
+`production` environment and are enabled. Step 4 onwards is open.
+
 | # | Where | What | Unblocks |
 |---|---|---|---|
 | 1 | cloud.unity.com | Create the project "Doodlebugs Revival" in the owner's organisation; note project id + organisation id | #73, wave 3 |
@@ -84,7 +89,7 @@ Points (Game Center, 1000 max): bronze 10, silver 25, gold 50, wings 10 →
 | `ready_ms` | ms i |
 | `weapon_pick` | weapon s |
 | `gadget_pick`, `gadget_use` | gadget s |
-| `plane_pick`, `skin_pick` | id i |
+| `plane_pick`, `skin_pick` | pick_id i |
 | `arena_toggle` | arena_index i, on b |
 | `supply_drop` | payload s |
 | `supply_drop_end` | outcome s |
@@ -96,6 +101,15 @@ Points (Game Center, 1000 max): bronze 10, silver 25, gold 50, wings 10 →
 | `lean_first_full` | scheme s, bonus_pct i |
 | `ui_theme_set` | theme s, source s |
 | `profile_reset` | reason s |
+| `service_points` | points i, total i, rank i |
+| `rank_up` | rank i |
+| `medal_earned` | medal s, tier i |
+| `service_record_open` | rank i, medals i |
+| `iap_view` | product s |
+| `iap_purchase` | product s, asked b |
+| `iap_fail` | reason s |
+| `iap_deferred`, `iap_restore` | none |
+| `iap_restore_done` | owned i, delivered i |
 
 UGS adds its own standard events (`gameStarted`, `gameEnded`, `newPlayer`, `clientDevice`) and fields (platform, version, country).
 
@@ -105,6 +119,8 @@ Renames made to keep one type per parameter:
 - `pickup.type` → `pickup_type`;
 - `hangar_open.mode` → `hangar_mode` (a different meaning from solo/party);
 - `flight_preset.name` → `preset`.
+- `plane_pick` / `skin_pick` `.id` → `pick_id`, and `medal_earned.id` → `medal`: UGS refused a
+  custom parameter named `id` (2026-12-09), and the two would have had different types anyway.
 
 `time_to_first_shot.seconds` and `round_end.duration` are now numbers instead of strings.
 

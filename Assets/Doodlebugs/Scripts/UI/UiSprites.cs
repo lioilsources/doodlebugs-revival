@@ -280,6 +280,85 @@ public static class UiSprites
         return d < rim && d > 0.12f;
     });
 
+    /// <summary>Medal glyph (service record, Prompts/38): a ribbon over a disc.</summary>
+    public static Sprite Medal => _medal != null ? _medal : _medal = Glyph((x, y) =>
+    {
+        // ribbon: a V from the top edge down to the disc
+        bool ribbon = y > 0.5f && y < 0.92f && Mathf.Abs(x - 0.5f) < 0.06f + (y - 0.5f) * 0.42f
+                      && Mathf.Abs(x - 0.5f) > (y - 0.5f) * 0.42f - 0.08f;
+        float dx = x - 0.5f, dy = y - 0.34f;
+        float d = Mathf.Sqrt(dx * dx + dy * dy);
+        bool disc = d < 0.26f && !(d > 0.17f && d < 0.20f);   // disc with an engraved ring
+        return ribbon || disc;
+    });
+
+    private static Sprite _medal;
+
+    private static readonly Sprite[] _insignia = new Sprite[8];
+
+    /// <summary>Rank insignia (service record, Prompts/38), one glyph per rank
+    /// index: chevron (Cadet), one to three diamond pips (lieutenants, Captain), one to
+    /// three stars (Major..Colonel), a star in a wreath (Brigadier General).
+    /// Our own system, not a copy of any real army's.</summary>
+    public static Sprite RankInsignia(int rank)
+    {
+        rank = Mathf.Clamp(rank, 0, _insignia.Length - 1);
+        if (_insignia[rank] != null) return _insignia[rank];
+        return _insignia[rank] = Glyph((x, y) => InsigniaInside(rank, x, y));
+    }
+
+    private static bool InsigniaInside(int rank, float x, float y)
+    {
+        switch (rank)
+        {
+            case 0:   // chevron pointing up
+                return SegDist(x, y, 0.18f, 0.36f, 0.50f, 0.66f) < 0.085f ||
+                       SegDist(x, y, 0.50f, 0.66f, 0.82f, 0.36f) < 0.085f;
+            case 1:
+            case 2:
+            case 3:   // 1..3 diamond pips in a row (bars would read as a menu icon)
+            {
+                int pips = rank;
+                float r = pips == 1 ? 0.22f : pips == 2 ? 0.18f : 0.15f;   // fewer = larger
+                float step = 2f * r + 0.02f;
+                float x0 = 0.5f - (pips - 1) * step / 2f;
+                for (int i = 0; i < pips; i++)
+                    if (Mathf.Abs(x - (x0 + i * step)) + Mathf.Abs(y - 0.5f) < r) return true;
+                return false;
+            }
+            case 4: return Star(x, y, 0.50f, 0.50f, 0.36f);
+            case 5: return Star(x, y, 0.28f, 0.50f, 0.22f) || Star(x, y, 0.72f, 0.50f, 0.22f);
+            case 6:
+                return Star(x, y, 0.50f, 0.63f, 0.19f) || Star(x, y, 0.27f, 0.35f, 0.19f) ||
+                       Star(x, y, 0.73f, 0.35f, 0.19f);
+            default:  // star inside an open wreath (two arcs)
+            {
+                if (Star(x, y, 0.50f, 0.54f, 0.22f)) return true;
+                float dx = x - 0.5f, dy = y - 0.5f;
+                float d = Mathf.Sqrt(dx * dx + dy * dy);
+                return d > 0.36f && d < 0.44f && y < 0.78f && Mathf.Abs(dx) > 0.06f;
+            }
+        }
+    }
+
+    /// <summary>Inside a five-pointed star (point up) of outer radius r.</summary>
+    private static bool Star(float x, float y, float cx, float cy, float r)
+    {
+        float dx = x - cx, dy = y - cy;
+        float d = Mathf.Sqrt(dx * dx + dy * dy);
+        if (d > r) return false;
+        if (d < r * 0.38f) return true;
+        // angle from the top point, folded into one 72-degree sector
+        float a = Mathf.Atan2(dx, dy) * Mathf.Rad2Deg;
+        a = Mathf.Repeat(a + 36f, 72f) - 36f;   // -36..36, 0 = a point
+        float t = Mathf.Abs(a) / 36f;           // 0 at the point, 1 at the notch
+        // edge from the point (radius r) to the notch (radius 0.38 r) is a
+        // straight line; approximate its polar radius by interpolating in 1/r
+        float inner = r * 0.38f;
+        float edge = 1f / Mathf.Lerp(1f / r, 1f / inner, t);
+        return d <= edge;
+    }
+
     private static float SegDist(float x, float y, float ax, float ay, float bx, float by)
     {
         float vx = bx - ax, vy = by - ay;

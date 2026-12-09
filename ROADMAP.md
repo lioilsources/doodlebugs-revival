@@ -291,6 +291,27 @@ funnel L1→L5 ≥ 60 %; D1 ≥ 30 %.
   skiny jsou jediná kosmetika, kterou nelze vyhrát.
 - **Sbírka** (`Scripts/UI/CollectionScreen.cs`): tvary 15, skiny 50, zbraně
   8, % dokončení, badge NEW, náhled combo = existující picker karty.
+- **Služební záznam pilota** `[wip]` (Prompts/38; `Scripts/UI/ServiceRecordScreen.cs`, přání
+  hráče z Google Play, e-mail 2026-12-05: achievementy, cloud save, medaile,
+  vyznamenání, služební záznam, statistiky, vojenské hodnosti):
+  - **Hodnosti** podle služebních bodů (kills, vyhraná kola, odehrané běhy;
+    killy botů vážené podle tieru, D10), např. Cadet → 2nd Lieutenant →
+    … → Major → Colonel, odznak u jména v hangáru a ve výsledcích.
+    Hodnost je čistě kosmetická, nic neodemyká v LAN (zásada 4).
+  - **Medaile a vyznamenání:** WWI pojmenované achievementy (první kill,
+    ACE = 5 killů, triple v jednom kole, výhra běhu bez smrti, všechny
+    tvary, 4 hráči v LAN…), zlatá/stříbrná/bronzová úroveň u počítaných.
+    Lokální definice v kódu = jediný zdroj; fáze 6 je jen zrcadlí do
+    Game Center / Play Games.
+  - **Statistiky:** obrazovka nad existujícím `PlayerProfile.Stats`
+    (kills, deaths, K/D, kola, výhry, sólo/LAN, čas ve vzduchu) + nové
+    čítače (nejdelší série, oblíbený tvar a zbraň, sestřelené tiery botů).
+    Rozšíření schématu přes `schemaVersion` migraci.
+  - Povýšení a medaile = událost se 4 kanály (zásada 3): odznak/medaile
+    v results sekvenci, zvuk, haptika, text. Názvy hodností a medailí přes
+    `Loc` do všech katalogů.
+  - Eventy: `rank_up {rank}`, `medal_earned {medal, tier}`,
+    `service_record_open`.
 - **IAP naostro:** vlastník založí produkty v App Store Connect + Play
   Console (ids v `IAPManager.SkinBundles`), reálné ceny místo placeholderu,
   Restore Purchases, UGS receipt validace. **Starter pack** ($1,99: skin +
@@ -334,7 +355,9 @@ peníze“ prošel; store listing už neslibuje „no IAP“.
 **Práce**
 - **Game Center / Play Games:** tichý login, leaderboardy (hvězdy kampaně,
   killy celkem, nejlepší čas levelu), ~20 achievementů (první kill, ACE,
-  100 killů, všechny světy, všechny tvary, LAN 4 hráči…).
+  100 killů, všechny světy, všechny tvary, LAN 4 hráči…). Achievementy =
+  medaile ze služebního záznamu (fáze 4), synchronizované zpětně při
+  prvním přihlášení; hra bez přihlášení o nic nepřichází.
 - **Review prompt:** `UnityEngine.iOS.Device.RequestStoreReview()` po
   dokončení 2. světa nebo 3 LAN výhrách v řadě, max 1× za 90 dní, nikdy po
   prohře.
@@ -412,6 +435,7 @@ Při nárazovém tempu; každá fáze je samostatně vydatelná.
 | D7 | Jazyky při startu? | cs + en úplně. Nic napůl. |
 | D8 | Rozsah kampaně? | 50 levelů (5 × 10); 30 jako minimum, pokud dojde čas. |
 | D9 | Cena skin bundlů | Business call vlastníka ($2,99/$3,99 jsou placeholdery). |
+| D10 | Co se počítá do hodnosti a medailí? | Sólo i LAN; killy botů vážené tierem (Rookie málo, Baron jako člověk), aby farmení Rookieho nevedlo k plukovníkovi. Cloud save (fáze 5) musí nést i služební záznam. |
 
 ---
 

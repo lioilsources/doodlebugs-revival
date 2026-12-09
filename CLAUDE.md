@@ -9,7 +9,7 @@ Instructions for Claude Code when working in this repository.
 ## Product Direction (2026-09-11)
 
 The product plan lives in `ROADMAP.md` (Czech). Read it before proposing or
-planning any feature; it defines phases, KPIs and open decisions D1–D9.
+planning any feature; it defines phases, KPIs and open decisions D1–D10.
 
 **Status:** v2.14.0 tagged 2026-11-29 (45 languages); CI ships every `v*.*.*` tag to
 TestFlight / Firebase App Distribution. Store submission is plan 33. Boot
@@ -115,6 +115,10 @@ the relevant one before touching flight, weapons or hangar UI. Summary:
   into a turn adds up to 15 % turn rate; the meter rewards motion and leaks,
   a held pose earns nothing. `tools/flight/lean_sim.py --check` guards the
   numbers (mirror of the future `Flight/LeanModel.cs`).
+- **Plan 38 (`[wip]`, waves 1-1b implemented):** pilot service record - ranks,
+  medals, stats over `PlayerProfile` v2 (`Meta/ServiceRecord.cs`,
+  `UI/ServiceRecordScreen.cs`); `Prompts/38-CLAUDE-PLAN-service-record.md`.
+  Medal keys are append-only (future store achievement ids).
 
 ## Tech Stack
 

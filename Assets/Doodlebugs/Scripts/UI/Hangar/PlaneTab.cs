@@ -285,7 +285,7 @@ public class PlaneTab : MonoBehaviour
         }
         SfxManager.PlayConfirm();
         SfxManager.Haptic(HapticKind.Light);
-        Telemetry.Log(model ? "plane_pick" : "skin_pick", ("id", id));
+        Telemetry.Log(model ? "plane_pick" : "skin_pick", ("pick_id", id));
         _refreshAt = Time.unscaledTime + 0.15f;
         HangarScreen.Instance?.PunchHero();
     }
