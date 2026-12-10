@@ -34,7 +34,11 @@ is sent to us or to any third party.</p>
 <p>The game uses Unity Gaming Services Analytics (Unity Technologies) to
 count gameplay events: app start, rounds started and finished, kills and
 deaths per round, round length, chosen weapon, gadget, plane and arena,
-settings changes, and how long it takes to fire the first shot. Unity adds
+settings changes, how long it takes to fire the first shot, ranks and
+medals earned, and in-app purchases (which product, whether it succeeded;
+never payment details, which only Apple or Google see). If the game crashes,
+Unity Cloud Diagnostics receives a crash report (stack trace, device model,
+operating system, game version). Unity adds
 the device model, operating system, game version, language and a country
 derived from the IP address, and keys the events to a random installation
 ID that Unity generates for this install.</p>
@@ -61,16 +65,20 @@ ID that Unity generates for this install.</p>
 </ul>
 
 <h2>On your device</h2>
-<p>Your settings (controls, theme, sound) are stored on
-the device only and are deleted with the app.</p>
+<p>Your settings (controls, theme, sound) and your service record (rank,
+medals, statistics) are stored on the device only and are deleted with the
+app. If you are signed in to Game Center (iOS) or Google Play Games
+(Android), earned medals are also reported there as achievements under
+Apple's or Google's own privacy terms.</p>
 
 <h2>What we don't do</h2>
 <ul>
   <li>No accounts, no sign-in.</li>
   <li>No tracking, no advertising SDKs, no advertising ID.</li>
-  <li>No in-app purchases.</li>
+  <li>In-app purchases are cosmetic plane liveries, paid through Apple or
+      Google; we never see your payment details.</li>
   <li>No selling or sharing of data with anyone except Unity as our
-      analytics processor.</li>
+      analytics and crash-report processor.</li>
 </ul>
 
 <h2>Children</h2>

@@ -8,7 +8,7 @@ Texty anglicky, první verze jen v angličtině.
 Doodlebugs Revival
 
 ## Short description (80)
-Local-multiplayer biplane dogfights. No accounts, no ads, no purchases.
+Local-multiplayer biplane dogfights. No accounts, no ads, no pay-to-win.
 
 ## Full description (4000)
 Grab a friend, sit in the same room, and dogfight.
@@ -27,7 +27,7 @@ Alone? Tap PRACTICE and fly against a training drone.
 - STALL AND RECOVER: let the engine die, flip, relight it - or double-tap the stick and the plane does it for you.
 - GAMEPADS: plug in a controller and the touch controls step aside.
 
-No ads, no in-app purchases, no account. Just planes.
+No ads, no pay-to-win, no account. Just planes.
 
 Playing together needs a second Android device nearby. Android phones and
 iPhones do not play with each other.
@@ -47,12 +47,13 @@ iPhones do not play with each other.
 - Ads: no ads.
 - App access: all functionality is available without special access.
 - Content rating (IARC): violence - cartoon or fantasy, mild; no user
-  communication, no purchases, no location sharing. Expect PEGI 7 / ESRB E10+.
+  communication, in-app purchases (cosmetic), no location sharing. Expect PEGI 7 / ESRB E10+.
 - Target audience: 13 and over (not designed for children; avoids the
   Families policy).
 - Data safety (since v2.15, UGS Analytics): collected, not shared -
-  App activity > App interactions; App info and performance > Diagnostics;
-  Device or other IDs (UGS installation id); Approximate location (country
+  App activity > App interactions; App info and performance > Crash logs,
+  Diagnostics; Financial info > Purchase history (`iap_*` events, product id
+  and result only); Device or other IDs (UGS installation id); Approximate location (country
   from the IP). Purpose: Analytics. Encrypted in transit: yes. Users can
   request deletion: yes (STATS OFF in Settings). Not optional at install,
   but the player can switch it off. Permissions (Bluetooth, nearby Wi-Fi

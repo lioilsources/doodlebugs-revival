@@ -12,7 +12,7 @@ Couch WWI biplane dogfights
 
 ## Promotional text (170)
 Grab a friend, sit in the same room and dogfight. Pick a plane, draft a
-weapon, first to three kills wins. No accounts, no ads, no purchases.
+weapon, first to three kills wins. No accounts, no ads, no pay-to-win.
 
 ## Description
 Grab a friend, sit in the same room, and dogfight.
@@ -39,7 +39,7 @@ against a training drone.
   the stick and the plane does it for you.
 - PICK A LOOK: ten hangar themes, from poster art to arcade neon.
 
-No ads, no in-app purchases, no account. Just planes.
+No ads, no pay-to-win, no account. Just planes.
 
 Playing together needs a second iPhone or iPad nearby. iPhones and
 Android phones do not play with each other.
@@ -56,9 +56,12 @@ biplane,dogfight,local multiplayer,couch,arcade,plane,shooter,retro,pixel,party,
 Since v2.15 (UGS Analytics, Prompts/37) - Data Not Linked to You,
 no tracking:
 - Usage Data > Product Interaction - Analytics
-- Diagnostics > Other Diagnostic Data, Performance Data - Analytics
+- Diagnostics > Crash Data, Performance Data, Other Diagnostic Data -
+  Analytics (Cloud Diagnostics crash reports since plan 37 step 4)
 - Identifiers > Device ID - Analytics (the UGS installation id)
 - Location > Coarse Location - Analytics (country from the IP)
+- Purchases > Purchase History - Analytics (`iap_purchase` / `iap_fail`
+  events: product id and result, no payment data)
 "Used to track you": No. No ads SDK, no accounts, no IDFA, no ATT prompt.
 Peer names in MultipeerConnectivity never leave the devices.
 
@@ -78,7 +81,7 @@ Manual release after approval (plan 33 R7).
 
 ```
 Local multiplayer dogfight for 2-8 nearby devices. No accounts, no
-servers, no purchases, no ads.
+servers, no ads; in-app purchases are cosmetic liveries only.
 
 ONE DEVICE: launch, tap PRACTICE, then FLY. You fly a practice round
 against a training drone (right thumb: the stick steers, left thumb: the
