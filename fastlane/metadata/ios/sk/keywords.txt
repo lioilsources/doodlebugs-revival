@@ -1,1 +1,1 @@
-dvojplošník,letecký súboj,lokálny multiplayer,gauč,arkáda,wifi,lietadlo,strieľačka,retro
+dvojplošník,lietadlá,letecký súboj,offline,boti,multiplayer,arkáda,strieľačka,retro,pixel,párty

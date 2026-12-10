@@ -1,1 +1,1 @@
-biplan,combat aérien,multijoueur local,canapé,arcade,wifi,avion,shooter,rétro,pixel,soirée
+biplan,combat aérien,hors ligne,avion,jeu d'avion,arcade,tir,multijoueur local,rétro,pixel,bots

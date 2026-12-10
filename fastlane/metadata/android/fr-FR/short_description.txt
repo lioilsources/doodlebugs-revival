@@ -1,1 +1,1 @@
-Combats de biplans en multijoueur local. Sans compte, sans pub, sans pistage.
+Duels aériens en biplan contre des bots, hors ligne ou entre amis. Sans pub.

@@ -1,14 +1,19 @@
-Rủ bạn ngồi chung phòng và không chiến.
+Chạm CHƠI và lao vào không chiến. Một mình, ở bất cứ đâu, kể cả khi offline.
 
-Doodlebugs Revival là game arcade bắn súng máy bay hai tầng cánh Thế chiến I, nhiều người chơi cục bộ. Từ hai đến tám thiết bị tự tìm thấy nhau: không tài khoản, không máy chủ, không cần cài đặt. Mở game trên cả hai, chúng ghép đôi trong vài giây và bầu trời đầy đạn lửa.
+Doodlebugs Revival là game bắn máy bay hai tầng cánh phong cách arcade. CHƠI đưa bạn lên trời chỉ sau vài giây, đối đầu với những bot biết bay, biết thất tốc và chiến đấu như phi công thật. Bốn cấp bậc - Tân binh, Phi công, Át chủ bài và Nam tước - bám sát trình độ của bạn: thắng thì ván sau khó hơn, thua thì dễ thở hơn.
 
-- VÒNG ĐẤU NHANH: ai hạ 3 máy bay trước, hoặc đến khi chuông 3 phút vang lên. Chuỗi 5 vòng với bục vinh danh cho nhà vô địch.
-- NHÀ KHO MÁY BAY: giữa các vòng, chọn vũ khí mới (súng máy, pháo phòng không, bom, tên lửa, mìn) và dùng điểm nâng cấp khiên, thân, động cơ, tốc độ bắn.
-- CHÂN TRỜI PHÁ HỦY ĐƯỢC: mỗi vòng đổi đấu trường và bức tường biển quảng cáo cổ vẽ tay. Bắn sập các tòa tháp từng mảnh.
-- VẬT PHẨM HỖ TRỢ: máy bay bị hạ thả bóng bay máu, khiên, sửa chữa và tăng sát thương.
-- CO-OP TRÊN SOFA: tối đa 4 phi công trên một máy tính với tay cầm và bàn phím; điều khiển bằng con quay hoặc cảm ứng trên điện thoại và máy tính bảng.
-- TRÁI TIM 8-BIT: nhạc chiptune tạo tự động, đồ họa pixel phẳng và nhịp "thêm một vòng nữa".
+Có bạn bè ở gần? Chạm NHÓM. Các điện thoại và máy tính bảng Android ở gần tự tìm thấy nhau qua Wi-Fi hoặc Bluetooth: không tài khoản, không máy chủ, không cần thiết lập. Bot có thể lấp các chỗ trống.
 
-Không quảng cáo, không mua trong ứng dụng, không thu thập dữ liệu. Chỉ có máy bay.
+- VÁN ĐẤU NHANH: ai hạ 3 máy bay trước, hoặc đến khi chuông 3 phút vang lên. Chuỗi 5 ván, nhà vô địch bước lên bục vinh quang.
+- NHÀ CHỨA MÁY BAY: trước mỗi ván, chọn vũ khí (súng máy, pháo phòng không, bom, tên lửa, mìn, đạn tự dẫn), chọn trang bị (nitro, lộn thùng, sấm sét) và dùng điểm chuỗi để nâng cấp khiên, thân máy bay, động cơ và tốc độ bắn.
+- HỒ SƠ QUÂN VỤ: thăng cấp từ Học viên lên Tướng, giành huân chương và lưu lại số lần hạ gục, chuỗi hạ gục và chiến thắng.
+- 15 MÁY BAY, 12 MÀU SƠN: từ máy bay hai tầng cánh cổ điển đến rồng, ong bắp cày và máy bay giấy. Mỗi hình dáng bắn ra nguyên tố riêng - lửa, sét, nọc độc, plasma.
+- ĐỊA HÌNH PHÁ HỦY ĐƯỢC: năm đấu trường, từ đường chân trời thành phố đến núi lửa. Bắn tan mặt đất từng mảnh một và ẩn mình trong mây.
+- TIẾP TẾ TRÊN KHÔNG: bắn rơi thùng hàng trên trời để nhận vũ khí đặc biệt.
+- THẤT TỐC VÀ HỒI PHỤC: để động cơ tắt, lật mình, khởi động lại - hoặc chạm đúp cần điều khiển và máy bay sẽ tự làm giúp bạn.
+- CHỌN GIAO DIỆN: mười chủ đề nhà chứa, từ tranh áp phích đến neon arcade.
+- TAY CẦM: kết nối tay cầm và các nút cảm ứng sẽ tự nhường chỗ.
 
-Lưu ý: để chơi với người khác cần thiết bị thứ hai trong cùng mạng.
+Không quảng cáo, không mua hàng trong ứng dụng, không tài khoản. Chỉ có máy bay.
+
+Chơi nhóm cần thêm một thiết bị Android ở gần. Điện thoại Android và iPhone không thể chơi cùng nhau.

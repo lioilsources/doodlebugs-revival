@@ -1,1 +1,1 @@
-biplan,flykamp,lokal multiplayer,sofa,arkade,wifi,fly,shooter,retro,pixel,fest,versus
+biplan,luftkamp,fly,offline,bots,multiplayer,sofaspil,arkade,skydespil,retro,pixel,fest

@@ -1,14 +1,19 @@
-Coge a un amigo, sentaos en la misma sala y a combatir.
+Toca JUGAR y a combatir. Solo, donde sea, incluso sin conexión.
 
-Doodlebugs Revival es un arcade de biplanos de la Primera Guerra Mundial en multijugador local. De dos a ocho dispositivos se encuentran solos: sin cuentas, servidores ni configuración. Abre el juego en ambos, se emparejan en segundos y el cielo se llena de balas trazadoras.
+Doodlebugs Revival es un juego arcade de disparos con biplanos. JUGAR te pone en el aire en segundos contra bots que vuelan, entran en pérdida y combaten como pilotos de verdad. Cuatro rangos - Novato, Piloto, As y Barón - se adaptan a tu ritmo: si ganas, la siguiente ronda se pone más dura; si pierdes, se suaviza.
 
-- RONDAS RÁPIDAS: el primero en 3 derribos o hasta que suene la campana de los 3 minutos. Series al mejor de 5 con podio para el campeón.
-- EL HANGAR: entre rondas elige un arma nueva (ametralladoras, antiaérea, bombas, cohetes, minas) y gasta puntos en mejoras de escudo, casco, motor y cadencia.
-- HORIZONTE DESTRUCTIBLE: cada ronda cambia la arena y su muro de carteles vintage pintados a mano. Derriba las torres pieza a pieza.
-- POTENCIADORES: los aviones derribados sueltan globos con salud, escudo, reparaciones y más daño.
-- COOP EN EL SOFÁ: hasta 4 pilotos en un ordenador con mandos y teclado; giroscopio o control táctil en móviles y tabletas.
-- CORAZÓN DE 8 BITS: banda sonora chiptune procedural, pixel art plano y el ritmo de «una ronda más».
+¿Amigos cerca? Toca FIESTA. Los celulares y tabletas Android cercanos se encuentran solos por Wi-Fi o Bluetooth: sin cuentas, sin servidores, sin configuración. Los bots pueden ocupar los asientos libres.
 
-Sin anuncios, sin compras dentro de la app, sin recopilación de datos. Solo aviones.
+- RONDAS RÁPIDAS: gana el primero en lograr 3 derribos o quien vaya delante al sonar los 3 minutos. Series al mejor de 5 con podio para el campeón.
+- EL HANGAR: antes de cada ronda, elige un arma (ametralladoras, antiaéreo, bombas, cohetes, minas, proyectiles teledirigidos) y un gadget (nitro, tonel, trueno), y gasta puntos en mejoras de escudo, fuselaje, motor y cadencia de tiro.
+- HOJA DE SERVICIOS: asciende de Cadete a General, gana medallas y guarda tus derribos, rachas y victorias.
+- 15 AVIONES, 12 PINTURAS: del biplano clásico a un dragón, una avispa y un avión de papel. Cada forma dispara su propio elemento - fuego, rayo, veneno, plasma.
+- TERRENO DESTRUCTIBLE: cinco escenarios, de los rascacielos de una ciudad a un volcán. Destruye el suelo bloque a bloque y escóndete en las nubes.
+- SUMINISTROS: derriba una caja en pleno vuelo y consigue un arma especial.
+- PÉRDIDA Y RECUPERACIÓN: deja que el motor se apague, da la vuelta y vuelve a arrancarlo - o toca dos veces el joystick y el avión lo hace por ti.
+- TU ESTILO: diez temas de hangar, del cartel clásico al neón arcade.
+- CONTROLES: conecta un control y los controles táctiles se hacen a un lado.
 
-Nota: para jugar contra otros hace falta un segundo dispositivo en la misma red.
+Sin anuncios, sin compras dentro de la app, sin cuenta. Solo aviones.
+
+Para jugar en FIESTA se necesita otro dispositivo Android cerca. Los celulares Android y los iPhone no juegan entre sí.

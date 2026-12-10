@@ -1,14 +1,19 @@
-Ota kaveri, istukaa samaan huoneeseen ja taistelkaa.
+Paina PELAA ja ilmataisteluun. Yksin, missä vain, myös ilman verkkoa.
 
-Doodlebugs Revival on ensimmäisen maailmansodan kaksitasoilla pelattava arcade-räiskintä paikallisena moninpelinä. Kahdesta kahdeksaan laitetta löytää toisensa automaattisesti: ei tilejä, palvelimia eikä asetuksia. Käynnistä peli molemmilla, ne yhdistyvät sekunneissa ja taivas täyttyy jälkiluodeista.
+Doodlebugs Revival on arcade-ammuntapeli kaksitasoilla. PELAA vie sinut ilmaan sekunneissa botteja vastaan, jotka lentävät, sakkaavat ja taistelevat kuin oikeat lentäjät. Neljä tasoa - Noviisi, Lentäjä, Ässä ja Paroni - mukautuvat sinuun: voitat, ja seuraava kierros on kovempi, häviät, ja se helpottuu.
 
-- NOPEAT KIERROKSET: ensimmäinen kolmeen pudotukseen tai kunnes 3 minuutin kello soi. Viiden voiton sarjat ja palkintokorokkeella mestari.
-- HALLI: valitse kierrosten välillä uusi ase (konekiväärit, ilmatorjunta, pommit, raketit, miinat) ja käytä pisteet kilpeen, runkoon, moottoriin ja tulinopeuteen.
-- TUHOUTUVA SILHUETTI: joka kierros vaihtaa areenan ja käsinmaalatut retrojulisteet. Ammu tornit palasiksi.
-- BONUKSET: alas ammutut koneet pudottavat ilmapalloja, jotka antavat terveyttä, kilven, korjauksen ja lisävahinkoa.
-- SOHVAYHTEISPELI: jopa 4 lentäjää yhdellä tietokoneella ohjaimilla ja näppäimistöllä; kallistus- tai kosketusohjaus puhelimilla ja tableteilla.
-- 8-BITTINEN SYDÄN: proseduraalinen chiptune-musiikki, litteä pikselitaide ja "vielä yksi kierros" -rytmi.
+Kavereita lähellä? Paina BILEET. Lähellä olevat Android-puhelimet ja -tabletit löytävät toisensa itse Wi-Fin tai Bluetoothin kautta: ei tilejä, ei palvelimia, ei asetuksia. Botit voivat täyttää tyhjät paikat.
 
-Ei mainoksia, ei sovelluksensisäisiä ostoksia, ei tietojen keräystä. Vain lentokoneita.
+- NOPEAT KIERROKSET: ensimmäinen kolmeen pudotukseen voittaa, tai kello soi kolmen minuutin kohdalla. Paras viidestä -sarjat ja palkintokoroke mestarille.
+- HANGAARI: valitse ennen jokaista kierrosta ase (konekiväärit, ilmatorjunta, pommit, raketit, miinat, hakeutuvat ammukset) ja apuväline (nitro, tynnyrikierre, ukkosenjyräys), ja käytä pisteitä kilven, rungon, moottorin ja tulinopeuden päivityksiin.
+- PALVELUSHISTORIA: nouse Kadetista kenraaliksi, ansaitse mitaleja ja pidä kirjaa pudotuksista, putkista ja voitoista.
+- 15 KONETTA, 12 MAALAUSTA: klassisesta kaksitasosta lohikäärmeeseen, ampiaiseen ja paperilennokkiin. Jokainen muoto ampuu omaa elementtiään - tulta, salamaa, myrkkyä, plasmaa.
+- TUHOUTUVA MAASTO: viisi areenaa kaupungin siluetista tulivuoreen. Ammu maasto palasiksi pala palalta ja piiloudu pilviin.
+- HUOLTOPUDOTUKSET: ammu laatikko alas taivaalta ja saat erikoisaseen.
+- SAKKAUS JA TOIPUMINEN: anna moottorin sammua, käännä kone ja käynnistä se uudelleen - tai kaksoisnapauta ohjainta, niin kone tekee sen puolestasi.
+- VALITSE TYYLI: kymmenen hangaariteemaa julistetaiteesta arcade-neoniin.
+- PELIOHJAIMET: kytke ohjain, niin kosketusohjaimet väistyvät.
 
-Huom: toisia vastaan pelaaminen vaatii toisen laitteen samassa verkossa.
+Ei mainoksia, ei sovelluksen sisäisiä ostoja, ei tiliä. Pelkkiä lentokoneita.
+
+Bilepeli vaatii toisen Android-laitteen lähelle. Android-puhelimet ja iPhonet eivät pelaa keskenään.

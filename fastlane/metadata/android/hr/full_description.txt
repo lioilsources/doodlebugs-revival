@@ -1,14 +1,19 @@
-Povedi prijatelja, sjednite u istu sobu i borite se.
+Dodirni IGRAJ i ravno u zračnu borbu. Sam, bilo gdje, čak i offline.
 
-Doodlebugs Revival je arkadna pucačina s dvokrilcima iz Prvog svjetskog rata za lokalni multiplayer. Od dva do osam uređaja pronalaze se automatski: bez računa, poslužitelja i postavljanja. Pokreni igru na oba, spojit će se za nekoliko sekundi, a nebo će se ispuniti svjetlećim mecima.
+Doodlebugs Revival arkadna je pucačina s dvokrilcima. IGRAJ te za nekoliko sekundi diže u zrak protiv botova koji lete, gube brzinu i bore se kao pravi piloti. Četiri čina - Novak, Pilot, As i Barun - prate tvoj tempo: pobijediš li, sljedeća runda je teža; izgubiš li, popušta.
 
-- BRZE RUNDE: prvi do 3 obaranja ili dok ne zazvoni zvono nakon 3 minute. Serije do 5 pobjeda s postoljem za prvaka.
-- HANGAR: između rundi odaberi novo oružje (strojnice, flak, bombe, rakete, mine) i potroši bodove na štit, trup, motor i brzinu paljbe.
-- RUŠIVI HORIZONT: svaka runda mijenja arenu i zid ručno oslikanih retro plakata. Raznesi tornjeve dio po dio.
-- POJAČANJA: oboreni avioni ispuštaju balone sa zdravljem, štitom, popravkom i većom štetom.
-- KAUČ KOOP: do 4 pilota na jednom računalu s gamepadovima i tipkovnicom; žiroskop ili dodir na mobitelima i tabletima.
-- 8-BITNO SRCE: proceduralna chiptune glazba, plosnata pixel grafika i ritam "još jedna runda".
+Prijatelji u blizini? Dodirni ZABAVA. Android telefoni i tableti u blizini sami se pronađu preko Wi-Fi-ja ili Bluetootha: bez računa, bez poslužitelja, bez postavljanja. Prazna mjesta mogu popuniti botovi.
 
-Bez reklama, bez kupnji u aplikaciji, bez prikupljanja podataka. Samo avioni.
+- BRZE RUNDE: pobjeđuje prvi s 3 obaranja ili onaj tko vodi nakon 3 minute. Serije do tri pobjede s pobjedničkim postoljem za prvaka.
+- HANGAR: prije svake runde odaberi oružje (strojnice, flak, bombe, rakete, mine, samonavođeni projektili), spravu (nitro, bačva, grom) i potroši bodove serije na štit, trup, motor i brzinu paljbe.
+- SLUŽBENI ZAPIS: napreduj od kadeta do generala, osvajaj medalje i čuvaj svoja obaranja, nizove i pobjede.
+- 15 AVIONA, 12 BOJA: od klasičnog dvokrilca do zmaja, ose i papirnatog aviončića. Svaki oblik ispaljuje svoj element - vatru, munju, otrov, plazmu.
+- RAZORIVI TEREN: pet arena, od gradskih nebodera do vulkana. Raznesi teren komad po komad i sakrij se u oblacima.
+- ZALIHE IZ ZRAKA: obori sanduk s neba i osvoji posebno oružje.
+- GUBITAK UZGONA I SPAS: pusti da se motor ugasi, preokreni avion i ponovno ga upali - ili dvaput dodirni palicu i avion će to učiniti za tebe.
+- ODABERI IZGLED: deset tema hangara, od plakatne umjetnosti do arkadnog neona.
+- GAMEPADOVI: priključi kontroler i dodirne kontrole se sklanjaju.
 
-Napomena: za igru protiv drugih treba ti drugi uređaj na istoj mreži.
+Bez reklama, bez kupnji u aplikaciji, bez računa. Samo avioni.
+
+Za način ZABAVA treba drugi Android uređaj u blizini. Android telefoni i iPhonei ne mogu igrati zajedno.

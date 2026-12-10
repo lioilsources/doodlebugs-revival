@@ -1,14 +1,19 @@
-Pak een vriend, ga in dezelfde kamer zitten en vecht.
+Tik op SPELEN en het luchtgevecht begint. Alleen, overal, zelfs offline.
 
-Doodlebugs Revival is een arcade-shooter met dubbeldekkers uit de Eerste Wereldoorlog voor lokale multiplayer. Twee tot acht apparaten vinden elkaar automatisch: geen accounts, servers of instellingen. Start de game op beide, ze koppelen binnen seconden en de lucht vult zich met lichtspoorkogels.
+Doodlebugs Revival is een arcade-shooter met dubbeldekkers. SPELEN zet je binnen enkele seconden in de lucht tegen bots die vliegen, overtrekken en vechten als echte piloten. Vier rangen - Groentje, Piloot, Aas en Baron - houden gelijke tred met jou: win je, dan wordt de volgende ronde zwaarder; verlies je, dan wordt het wat makkelijker.
 
-- SNELLE RONDES: eerst tot 3 neerhalingen of tot de bel van 3 minuten gaat. Reeksen van beste van 5 met een podium voor de kampioen.
-- DE HANGAR: kies tussen de rondes een nieuw wapen (mitrailleurs, luchtafweer, bommen, raketten, mijnen) en besteed punten aan schild, romp, motor en vuursnelheid.
-- VERNIETIGBARE SKYLINE: elke ronde wisselt de arena met een muur van met de hand geschilderde retro-reclameborden. Schiet de torens stuk voor stuk kapot.
-- POWER-UPS: neergehaalde vliegtuigen laten ballonnen vallen met gezondheid, schild, reparatie en extra schade.
-- BANK-COÖP: tot 4 piloten op één computer met gamepads en toetsenbord; gyro- of aanraakbediening op telefoon en tablet.
-- 8-BITS HART: procedurele chiptune-muziek, vlakke pixelart en het tempo van "nog één ronde".
+Vrienden in de buurt? Tik op FEEST. Android-telefoons en -tablets in de buurt vinden elkaar vanzelf via wifi of Bluetooth: geen accounts, geen servers, geen gedoe. Bots kunnen de lege plekken vullen.
 
-Geen reclame, geen aankopen in de app, geen gegevensverzameling. Alleen vliegtuigen.
+- SNELLE RONDES: wie als eerste 3 tegenstanders neerhaalt of na 3 minuten voorstaat, wint. Reeksen tot drie gewonnen rondes, met een podium voor de kampioen.
+- DE HANGAR: kies voor elke ronde een wapen (machinegeweren, luchtafweer, bommen, raketten, mijnen, zoekraketten) en een gadget (nitro, rolle, donderslag) en besteed reekspunten aan schild, romp, motor en vuursnelheid.
+- STAAT VAN DIENST: klim op van cadet tot generaal, verdien medailles en bewaar je neerhalingen, reeksen en overwinningen.
+- 15 VLIEGTUIGEN, 12 KLEURSCHEMA'S: van de klassieke dubbeldekker tot een draak, een wesp en een papieren vliegtuigje. Elke vorm vuurt zijn eigen element af - vuur, bliksem, gif, plasma.
+- VERWOESTBAAR TERREIN: vijf arena's, van een stadsskyline tot een vulkaan. Schiet het terrein stukje voor stukje kapot en verstop je in de wolken.
+- BEVOORRADING: schiet een kist uit de lucht voor een speciaal wapen.
+- OVERTREKKEN EN HERSTELLEN: laat de motor afslaan, draai om en start hem opnieuw - of tik twee keer op de stick en het vliegtuig doet het voor je.
+- KIES JE STIJL: tien hangarthema's, van posterkunst tot arcadeneon.
+- GAMEPADS: sluit een controller aan en de aanraakbediening gaat opzij.
 
-Let op: om tegen anderen te spelen heb je een tweede apparaat op hetzelfde netwerk nodig.
+Geen advertenties, geen in-app-aankopen, geen account. Gewoon vliegtuigen.
+
+Voor FEEST heb je een tweede Android-apparaat in de buurt nodig. Android-telefoons en iPhones spelen niet met elkaar.

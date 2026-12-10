@@ -1,14 +1,19 @@
-Tag en ven med, sæt jer i samme rum og kæmp.
+Tryk på SPIL og kast dig ud i luftkamp. Alene, hvor som helst, også offline.
 
-Doodlebugs Revival er en arkadeshooter med biplaner fra første verdenskrig til lokal multiplayer. To til otte enheder finder automatisk hinanden: ingen konti, servere eller opsætning. Start spillet på begge, de parres på få sekunder, og himlen fyldes med sporkugler.
+Doodlebugs Revival er et arkade-skydespil med biplaner. SPIL sender dig i luften på få sekunder mod bots, der flyver, staller og kæmper som rigtige piloter. Fire niveauer - Nybegynder, Pilot, Es og Baron - følger med dig: vinder du, bliver næste runde hårdere; taber du, letter det.
 
-- HURTIGE RUNDER: først til 3 nedskydninger eller til 3-minutters klokken ringer. Serier med bedst af 5 og podie til mesteren.
-- HANGAREN: vælg et nyt våben mellem runderne (maskingeværer, flak, bomber, raketter, miner) og brug point på skjold, skrog, motor og skudhastighed.
-- ØDELÆGGELIG SKYLINE: hver runde skifter arena og væg af håndmalede retroplakater. Skyd tårnene fra hinanden brik for brik.
-- POWER-UPS: nedskudte fly taber balloner med helbred, skjold, reparation og ekstra skade.
-- SOFA-SAMSPIL: op til 4 piloter på én computer med gamepads og tastatur; gyro eller touch på telefon og tablet.
-- 8-BIT-HJERTE: proceduremæssig chiptune-musik, flad pixelkunst og "bare én runde mere".
+Venner i nærheden? Tryk på FEST. Android-telefoner og -tablets i nærheden finder selv hinanden via Wi-Fi eller Bluetooth: ingen konti, ingen servere, ingen opsætning. Bots kan udfylde de tomme pladser.
 
-Ingen reklamer, ingen køb i appen, ingen dataindsamling. Bare fly.
+- HURTIGE RUNDER: først til 3 nedskydninger, eller den der fører efter 3 minutter. Serier til tre rundesejre med podie til mesteren.
+- HANGAREN: før hver runde vælger du et våben (maskingeværer, flak, bomber, raketter, miner, målsøgende missiler) og en gadget (nitro, tønderul, tordenbrag) og bruger seriepoint på skjold, skrog, motor og skudhastighed.
+- TJENESTEBLAD: stig fra kadet til general, vind medaljer og gem dine nedskydninger, stimer og sejre.
+- 15 FLY, 12 BEMALINGER: fra den klassiske biplan til en drage, en hveps og en papirflyver. Hver form skyder sit eget element - ild, lyn, gift, plasma.
+- DESTRUERBART TERRÆN: fem arenaer fra storbyens skyline til en vulkan. Skyd terrænet i stykker bid for bid, og gem dig i skyerne.
+- FORSYNINGER: skyd en kasse ned fra himlen og få et specialvåben.
+- STALL OG REDNING: lad motoren dø, vend flyet og start den igen - eller dobbelttryk på pinden, så klarer flyet det for dig.
+- VÆLG DIT LOOK: ti hangartemaer, fra plakatkunst til arkade-neon.
+- GAMEPADS: tilslut en controller, så træder touchstyringen til side.
 
-Bemærk: for at spille mod andre skal du bruge en ekstra enhed på samme netværk.
+Ingen reklamer, ingen køb i appen, ingen konto. Bare fly.
+
+FEST kræver en ekstra Android-enhed i nærheden. Android-telefoner og iPhones kan ikke spille sammen.

@@ -1,14 +1,18 @@
-Zober kamaráta, sadnite si do jednej miestnosti a bojujte.
+Ťukni na HRAŤ a hor sa do vzduchu. Sám, kdekoľvek, aj offline.
 
-Doodlebugs Revival je arkádová strieľačka s dvojplošníkmi z prvej svetovej vojny pre lokálny multiplayer. Dve až osem zariadení sa nájde samo: žiadne účty, servery ani nastavovanie. Spusti hru na oboch, spárujú sa za pár sekúnd a obloha sa zaplní stopovacími strelami.
+Doodlebugs Revival je arkádová strieľačka s dvojplošníkmi. HRAŤ ťa za pár sekúnd pošle do vzduchu proti botom, ktorí lietajú, strácajú rýchlosť a bojujú ako skutoční piloti. Štyri hodnosti - Nováčik, Pilot, Eso a Barón - s tebou držia krok: vyhráš a ďalšie kolo pritvrdí, prehráš a poľaví.
 
-- RÝCHLE KOLÁ: kto prvý zostrelí 3 lietadlá, alebo kým nezvoní 3-minútový zvon. Série na 5 víťazstiev s pódiom pre šampióna.
-- HANGÁR: medzi kolami si vyber novú zbraň (guľomety, flak, bomby, rakety, míny) a minie body na štít, trup, motor a rýchlosť streľby.
-- ZNIČITEĽNÝ HORIZONT: každé kolo strieda arénu a stenu ručne maľovaných retro bilboardov. Veže rozstrieľaj kúsok po kúsku.
-- BONUSY: zostrelené lietadlá zhadzujú balóny so zdravím, štítom, opravou a vyšším poškodením.
-- GAUČOVÉ KOOP: až 4 piloti na jednom počítači s gamepadmi a klávesnicou; gyroskop alebo dotykové ovládanie na telefónoch a tabletoch.
-- 8-BITOVÉ SRDCE: procedurálna chiptune hudba, plochá pixel art grafika a tempo „ešte jedno kolo".
+Kamaráti nablízku? Ťukni na PÁRTY. iPhony a iPady v okolí sa samy nájdu cez Wi-Fi alebo Bluetooth: žiadne účty, žiadne servery, žiadne nastavovanie. Voľné miesta môžu obsadiť boti.
 
-Bez reklám, bez nákupov v aplikácii, bez zberu dát. Len lietadlá.
+- RÝCHLE KOLÁ: vyhráva, kto prvý dá 3 zostrely, alebo kto vedie, keď odbijú 3 minúty. Série na tri víťazné kolá so stupňami víťazov pre šampióna.
+- HANGÁR: pred každým kolom si vyber zbraň (guľomety, flak, bomby, rakety, míny, samonavádzacie strely), výbavu (nitro, výkrut, hrom) a body zo série vlož do štítu, trupu, motora a kadencie streľby.
+- SLUŽOBNÝ ZÁZNAM: postúp od kadeta až po generála, zbieraj medaily a uchovaj si svoje zostrely, série a víťazstvá.
+- 15 LIETADIEL, 12 NÁTEROV: od klasického dvojplošníka po draka, osu a papierové lietadielko. Každý tvar strieľa vlastný živel - oheň, blesk, jed, plazmu.
+- ZNIČITEĽNÝ TERÉN: päť arén od panorámy veľkomesta po sopku. Rozstrieľaj terén kúsok po kúsku a skry sa v oblakoch.
+- ZÁSOBY ZO VZDUCHU: zostreľ bednu z oblohy a získaj špeciálnu zbraň.
+- PÁD A ZÁCHRANA: nechaj motor zhasnúť, prevráť sa a znova ho naštartuj - alebo dvakrát ťukni na páčku a lietadlo to urobí za teba.
+- VLASTNÝ ŠTÝL: desať motívov hangáru, od plagátovej grafiky po arkádový neón.
 
-Poznámka: na hru proti ostatným potrebuješ druhé zariadenie v rovnakej sieti.
+Žiadne reklamy, žiadne nákupy v aplikácii, žiadny účet. Len lietadlá.
+
+Hra v režime PÁRTY potrebuje druhý iPhone alebo iPad nablízku. iPhony a telefóny s Androidom spolu hrať nemôžu.

@@ -1,14 +1,18 @@
-Hívj egy barátot, üljetek egy szobába és harcoljatok.
+Koppints a JÁTÉK gombra, és kezdődhet a légiharc. Egyedül, bárhol, akár offline is.
 
-A Doodlebugs Revival az első világháború kétfedeleseivel játszható, helyi multiplayer arcade lövöldözős játék. Két-nyolc eszköz magától megtalálja egymást: nincs fiók, szerver vagy beállítás. Indítsd el a játékot mindkettőn, másodpercek alatt összepárosodnak, és az eget megtöltik a nyomjelző lövedékek.
+A Doodlebugs Revival egy arcade lövöldözős játék kétfedelű repülőkkel. A JÁTÉK pillanatok alatt a levegőbe repít olyan botok ellen, amelyek úgy repülnek, esnek át és harcolnak, mint az igazi pilóták. Négy fokozat - Újonc, Pilóta, Ász és Báró - igazodik hozzád: ha nyersz, a következő kör keményebb, ha veszítesz, könnyebb.
 
-- GYORS KÖRÖK: aki előbb ér el 3 leszedést, vagy amíg meg nem szólal a 3 perces harang. Öt győzelemig tartó sorozatok, a bajnoknak dobogóval.
-- A HANGÁR: a körök között válassz új fegyvert (géppuskák, légvédelmi löveg, bombák, rakéták, aknák), és költs pontokat pajzsra, törzsre, motorra és tűzgyorsaságra.
-- ROMBOLHATÓ LÁTVÁNY: minden körben új aréna és kézzel festett retró óriásplakátok falai. Lődd szét a tornyokat darabonként.
-- ERŐFORRÁSOK: a lelőtt gépek léggömböket ejtenek életerővel, pajzzsal, javítással és extra sebzéssel.
-- KANAPÉS KOOP: akár 4 pilóta egy számítógépen kontrollerrel és billentyűzettel; giroszkópos vagy érintéses vezérlés telefonon és tableten.
-- 8 BITES SZÍV: procedurális chiptune zene, lapos pixelgrafika és „még egy kör” tempó.
+Barátok a közelben? Koppints a BULI gombra. A közeli iPhone-ok és iPadek maguktól megtalálják egymást Wi-Fi-n vagy Bluetooth-on: nincs fiók, nincs szerver, nincs beállítás. Az üres helyeket botok is elfoglalhatják.
 
-Reklámok, alkalmazáson belüli vásárlások és adatgyűjtés nélkül. Csak repülők.
+- GYORS KÖRÖK: az nyer, aki elsőként szerez 3 lelövést, vagy aki a 3 perc végén vezet. Három nyert körig tartó sorozatok, a bajnoknak dobogóval.
+- A HANGÁR: minden kör előtt válassz fegyvert (géppuskák, légvédelmi ágyú, bombák, rakéták, aknák, önirányító lövedékek), kütyüt (nitro, orsó, mennydörgés), és költsd a sorozatpontokat pajzsra, törzsre, motorra és tűzgyorsaságra.
+- SZOLGÁLATI LAP: lépj elő kadétból tábornokká, szerezz érmeket, és őrizd meg lelövéseidet, sorozataidat és győzelmeidet.
+- 15 REPÜLŐ, 12 FESTÉS: a klasszikus kétfedelűtől a sárkányon és a darázson át a papírrepülőig. Minden forma a saját elemét lövi - tüzet, villámot, mérget, plazmát.
+- ROMBOLHATÓ TEREP: öt aréna a nagyvárosi látképtől a vulkánig. Lődd szét a terepet darabról darabra, és bújj el a felhők között.
+- UTÁNPÓTLÁS: lőj le egy ládát az égről egy különleges fegyverért.
+- ÁTESÉS ÉS MENTÉS: hagyd leállni a motort, fordulj át és indítsd újra - vagy koppints duplán a botkormányra, és a gép megcsinálja helyetted.
+- VÁLASSZ STÍLUST: tíz hangártéma a plakátgrafikától az arcade neonig.
 
-Megjegyzés: mások ellen játszáshoz egy második eszköz kell ugyanazon a hálózaton.
+Nincs reklám, nincs alkalmazáson belüli vásárlás, nincs fiók. Csak repülők.
+
+A BULI módhoz egy második iPhone vagy iPad kell a közelben. Az iPhone-ok és az androidos telefonok nem játszhatnak egymással.

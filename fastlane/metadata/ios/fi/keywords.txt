@@ -1,1 +1,1 @@
-kaksitaso,ilmataistelu,paikallinen moninpeli,sohva,arcade,wifi,lentokone,räiskintä,retro,pikseli
+kaksitaso,ilmataistelu,lentokone,lentopeli,offline,botit,moninpeli,arcade,ammuntapeli,retro,pikseli

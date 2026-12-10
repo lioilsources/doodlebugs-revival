@@ -1,1 +1,1 @@
-biplano,combate aéreo,multijugador local,sofá,arcade,wifi,avión,shooter,retro,pixel,fiesta,versus
+biplano,combate aéreo,sin conexión,aviones,juego de aviones,arcade,disparos,multijugador,pixel,bots

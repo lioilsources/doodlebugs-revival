@@ -1,1 +1,1 @@
-dvokrilnik,zračni boj,lokalni večigralec,kavč,arkada,wifi,letalo,strelska igra,retro,piksli
+dvokrilnik,letala,zračni boj,offline,boti,multiplayer,arkada,streljanka,retro,pixel,zabava
