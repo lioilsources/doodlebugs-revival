@@ -54,6 +54,7 @@ public class SettingsOverlay : MonoBehaviour
         Destroy(_panel);
         _panel = null;
         _leanToggle = null;
+        _statsToggle = null;
         _hint = null;
         if (!open) return;
         Build();
@@ -153,6 +154,8 @@ public class SettingsOverlay : MonoBehaviour
             Ui.TopBand(hint.rectTransform, 64f, 120f, 20f, 20f);
         }
 
+        BuildStatsToggle(face);
+
         var close = Ui.BigButton(face, "Close", Loc.T("common.close"), UiTheme.Confirm, Close);
         close.Label.fontSize = 22;
         Ui.Place(close.Panel.Root, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-18f, 18f), new Vector2(150f, 48f));
@@ -173,6 +176,7 @@ public class SettingsOverlay : MonoBehaviour
 
     private void Refresh()
     {
+        RefreshStats();
         if (_hint == null) return;   // desktop panel has no options
 
         var scheme = ControlSettings.Scheme;
@@ -246,6 +250,41 @@ public class SettingsOverlay : MonoBehaviour
         if (ControlSettings.Scheme == ControlScheme.Gyro || !LeanSensorAvailable) return;
         ControlSettings.SetLean(!ControlSettings.Lean);
         RefreshLeanRow();
+        SfxManager.Haptic(HapticKind.Light);
+    }
+
+    // --- STATS toggle (Prompts/37, S12: anonymous, opt-out, default ON) ------------
+
+    private Ui.Panel _statsToggle;
+    private Text _statsLabel;
+
+    /// <summary>Bottom row, between RECENTER and CLOSE, on every platform.</summary>
+    private void BuildStatsToggle(Transform face)
+    {
+        _statsToggle = Ui.Card(face, "Stats", UiTheme.Paper, UiTheme.RadiusButton, 4f);
+        Ui.Place(_statsToggle.Root, new Vector2(0f, 0f), new Vector2(0f, 0f), new Vector2(200f, 18f), new Vector2(180f, 48f));
+        _statsLabel = Ui.Text(_statsToggle.Face.transform, "Label", Loc.T("settings.stats_on"), UiTheme.Display, 20,
+            UiTheme.Ink, TextAnchor.MiddleCenter);
+        _statsLabel.resizeTextForBestFit = true;
+        _statsLabel.resizeTextMinSize = UiTheme.MinText;
+        _statsLabel.resizeTextMaxSize = _statsLabel.fontSize;
+        Ui.Press(_statsToggle.Face, ToggleStats);
+    }
+
+    private void RefreshStats()
+    {
+        if (_statsToggle == null) return;
+        bool on = Telemetry.Enabled;
+        _statsToggle.SetFace(on ? UiTheme.Pick : UiTheme.Paper);
+        _statsToggle.SetShadow(on ? 6f : 3f);
+        _statsLabel.text = Loc.T(on ? "settings.stats_on" : "settings.stats_off");
+        _statsLabel.color = on ? UiTheme.OnPick : UiTheme.Ink;
+    }
+
+    private void ToggleStats()
+    {
+        Telemetry.Enabled = !Telemetry.Enabled;
+        RefreshStats();
         SfxManager.Haptic(HapticKind.Light);
     }
 

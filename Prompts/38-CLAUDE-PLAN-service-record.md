@@ -69,7 +69,7 @@ ROADMAP Phase 4 item "Služební záznam pilota", decision D10. The owner chose
   `SfxManager.PlayConfirm`, `Haptic(Success)`, telemetry `rank_up` /
   `medal_earned`. Banners start 1.2 s after round end, 2.4 s apart.
 - Telemetry: `service_points {points,total,rank}`, `rank_up {rank}`,
-  `medal_earned {id,tier}`, `service_record_open {rank,medals}`.
+  `medal_earned {medal,tier}`, `service_record_open {rank,medals}`.
 
 ## 5. Open (later waves)
 

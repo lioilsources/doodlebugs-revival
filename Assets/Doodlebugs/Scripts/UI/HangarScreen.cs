@@ -655,7 +655,7 @@ public class HangarScreen : MonoBehaviour
             if (fresh) UiTween.Move(_hero, _heroHome - new Vector2(30f, 0f), _heroHome, 0.3f, UiTween.Ease.OutBack);
         }
 
-        if (!_rebuilding) Telemetry.Log("hangar_open", ("mode", mode));
+        if (!_rebuilding) Telemetry.Log("hangar_open", ("hangar_mode", mode));
         UiAudit.Check(_layer);
     }
 

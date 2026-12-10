@@ -27,7 +27,7 @@ Alone? Tap PRACTICE and fly against a training drone.
 - STALL AND RECOVER: let the engine die, flip, relight it - or double-tap the stick and the plane does it for you.
 - GAMEPADS: plug in a controller and the touch controls step aside.
 
-No ads, no in-app purchases, no data collection. Just planes.
+No ads, no in-app purchases, no account. Just planes.
 
 Playing together needs a second Android device nearby. Android phones and
 iPhones do not play with each other.
@@ -50,9 +50,14 @@ iPhones do not play with each other.
   communication, no purchases, no location sharing. Expect PEGI 7 / ESRB E10+.
 - Target audience: 13 and over (not designed for children; avoids the
   Families policy).
-- Data safety: no data collected, no data shared. Permissions (Bluetooth,
-  nearby Wi-Fi devices, location on Android 12 and older) are used only to
-  find nearby players; nothing leaves the device.
+- Data safety (since v2.15, UGS Analytics): collected, not shared -
+  App activity > App interactions; App info and performance > Diagnostics;
+  Device or other IDs (UGS installation id); Approximate location (country
+  from the IP). Purpose: Analytics. Encrypted in transit: yes. Users can
+  request deletion: yes (STATS OFF in Settings). Not optional at install,
+  but the player can switch it off. Permissions (Bluetooth, nearby Wi-Fi
+  devices, location on Android 12 and older) are used only to find nearby
+  players.
 - Government apps, financial features, health: no.
 
 ## Release
