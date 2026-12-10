@@ -1,14 +1,19 @@
-Ta med en kompis, sätt er i samma rum och slåss.
+Tryck på SPELA och ge dig ut i luftstrid. Ensam, var som helst, även offline.
 
-Doodlebugs Revival är en arkadshooter med biplan från första världskriget för lokal flerspelare. Två till åtta enheter hittar varandra automatiskt: inga konton, servrar eller inställningar. Starta spelet på båda, de parar ihop sig på några sekunder och himlen fylls av spårljus.
+Doodlebugs Revival är ett arkadskjutspel med biplan. SPELA tar dig upp i luften på några sekunder mot bottar som flyger, stallar och slåss som riktiga piloter. Fyra nivåer - Nybörjare, Pilot, Ess och Baron - håller jämna steg med dig: vinner du blir nästa runda tuffare, förlorar du lättar det.
 
-- SNABBA RUNDOR: först till 3 nedskjutningar eller tills 3-minutersklockan ringer. Serier i bäst av 5 med prispall för mästaren.
-- HANGAREN: välj ett nytt vapen mellan rundorna (kulsprutor, luftvärn, bomber, raketer, minor) och spendera poäng på sköld, skrov, motor och eldhastighet.
-- FÖRSTÖRBAR SKYLINE: varje runda byter arena och vägg av handmålade retroaffischer. Skjut sönder tornen bit för bit.
-- POWER-UPS: nedskjutna plan tappar ballonger med hälsa, sköld, reparation och extra skada.
-- SOFFSAMARBETE: upp till 4 piloter på en dator med handkontroller och tangentbord; gyro eller touch på mobil och surfplatta.
-- 8-BITARSHJÄRTA: procedurell chiptune-musik, platt pixelgrafik och tempot "bara en runda till".
+Vänner i närheten? Tryck på FEST. Android-telefoner och surfplattor i närheten hittar varandra själva via wifi eller Bluetooth: inga konton, inga servrar, inget krångel. Bottar kan fylla de tomma platserna.
 
-Ingen reklam, inga köp i appen, ingen datainsamling. Bara flygplan.
+- SNABBA RUNDOR: först till 3 nedskjutningar, eller den som leder efter 3 minuter. Serier till tre rundvinster med prispall för mästaren.
+- HANGAREN: inför varje runda väljer du ett vapen (kulsprutor, luftvärn, bomber, raketer, minor, målsökande robotar) och en pryl (nitro, tunnroll, åskknall) och lägger seriepoäng på sköld, skrov, motor och eldhastighet.
+- TJÄNSTEFÖRTECKNING: klättra från kadett till general, ta medaljer och spara dina nedskjutningar, sviter och segrar.
+- 15 PLAN, 12 LACKERINGAR: från det klassiska biplanet till en drake, en geting och ett pappersflygplan. Varje form skjuter sitt eget element - eld, blixt, gift, plasma.
+- FÖRSTÖRBAR TERRÄNG: fem arenor, från storstadssiluett till vulkan. Skjut sönder terrängen bit för bit och göm dig i molnen.
+- FÖRSÖRJNINGSLÅDOR: skjut ner en låda från himlen och få ett specialvapen.
+- STALL OCH RÄDDNING: låt motorn dö, vänd planet och starta den igen - eller dubbeltryck på spaken så gör planet det åt dig.
+- VÄLJ STIL: tio hangarteman, från affischkonst till arkadneon.
+- HANDKONTROLLER: koppla in en handkontroll så kliver pekkontrollerna åt sidan.
 
-Obs: för att spela mot andra behöver du en andra enhet i samma nätverk.
+Ingen reklam, inga köp i appen, inget konto. Bara flygplan.
+
+FEST kräver en andra Android-enhet i närheten. Android-telefoner och iPhones kan inte spela med varandra.

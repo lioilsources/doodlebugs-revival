@@ -1,14 +1,18 @@
-Grab a friend, sit in the same room, and dogfight.
+Tap PLAY and dogfight. Alone, anywhere, even offline.
 
-Doodlebugs Revival is a local-multiplayer WWI biplane arcade shooter. Two to eight devices find each other automatically: no accounts, no servers, no setup. Launch the game on both, they pair in seconds, and the sky fills with tracer fire.
+Doodlebugs Revival is an arcade biplane shooter. PLAY puts you in the air within seconds against bots that fly, stall and fight like pilots. Four ranks - Rookie, Pilot, Ace and Baron - keep pace with you: win and the next round gets tougher, lose and it eases off.
+
+Friends nearby? Tap PARTY. Nearby iPhones and iPads find each other on their own over Wi-Fi or Bluetooth: no accounts, no servers, no setup. Bots can fill the empty seats.
 
 - FAST ROUNDS: first to 3 kills or the 3-minute bell. Best-of-5 runs with a podium for the champion.
-- THE HANGAR: between rounds, draft a new weapon (machine guns, flak, bombs, rockets, mines) and spend run points on shield, hull, engine and fire-rate upgrades.
-- DESTRUCTIBLE SKYLINE: every round rotates the arena and its wall of hand-painted vintage billboards. Shoot the towers apart tile by tile.
-- POWER-UPS: downed planes drop balloons with health, shield, repairs and damage boosts.
-- COUCH CO-OP: up to 4 pilots on one desktop with gamepads and keyboard; gyro or touch controls on phones and tablets.
-- 8-BIT HEART: procedural chiptune soundtrack, flat pixel art, one-more-round pacing.
+- THE HANGAR: before every round, draft a weapon (machine guns, flak, bombs, rockets, mines, homing seekers), pick a gadget (nitro, barrel roll, thunderclap) and spend run points on shield, hull, engine and fire-rate upgrades.
+- SERVICE RECORD: climb from Cadet to General, earn medals and keep your kills, streaks and wins.
+- 15 PLANES, 12 PAINTS: from the classic biplane to a dragon, a wasp and a paper plane. Every shape fires its own element - fire, lightning, venom, plasma.
+- DESTRUCTIBLE GROUND: five arenas from a city skyline to a volcano. Shoot the terrain apart tile by tile and hide in the clouds.
+- SUPPLY DROPS: shoot a crate out of the sky for a special weapon.
+- STALL AND RECOVER: let the engine die, flip, relight it - or double-tap the stick and the plane does it for you.
+- PICK A LOOK: ten hangar themes, from poster art to arcade neon.
 
-No ads, no in-app purchases, no data collection. Just planes.
+No ads, no in-app purchases, no account. Just planes.
 
-Note: playing against others needs a second device on the same network.
+Party play needs a second iPhone or iPad nearby. iPhones and Android phones do not play with each other.

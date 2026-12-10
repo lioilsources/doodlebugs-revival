@@ -1,14 +1,19 @@
-Agafa un amic, seieu a la mateixa sala i lluiteu.
+Toca JUGA i a combatre. Sol, a qualsevol lloc, fins i tot sense connexió.
 
-Doodlebugs Revival és un arcade de biplans de la Primera Guerra Mundial en multijugador local. Entre dos i vuit dispositius es troben sols: sense comptes, servidors ni configuració. Obre el joc als dos, s'aparellen en segons i el cel s'omple de bales traçadores.
+Doodlebugs Revival és un joc arcade de trets amb biplans. JUGA t'envia a l'aire en pocs segons contra bots que volen, entren en pèrdua i lluiten com pilots de debò. Quatre rangs - Novell, Pilot, As i Baró - s'adapten al teu ritme: si guanyes, la ronda següent es complica; si perds, s'afluixa.
 
-- RONDES RÀPIDES: el primer a 3 abatiments o fins que soni la campana dels 3 minuts. Sèries al millor de 5 amb podi per al campió.
-- EL HANGAR: entre rondes tria una arma nova (metralladores, antiaèria, bombes, coets, mines) i gasta punts en millores d'escut, casc, motor i cadència.
-- HORITZÓ DESTRUÏBLE: cada ronda canvia l'arena i la seva paret de cartells antics pintats a mà. Desfés les torres peça a peça.
-- POTENCIADORS: els avions abatuts deixen anar globus amb salut, escut, reparacions i més dany.
-- COOPERATIU AL SOFÀ: fins a 4 pilots en un ordinador amb comandaments i teclat; control per giroscopi o tàctil en mòbils i tauletes.
-- COR DE 8 BITS: banda sonora chiptune procedural, pixel art pla i ritme d'una ronda més.
+Amics a prop? Toca FESTA. Els mòbils i tauletes Android propers es troben sols per Wi-Fi o Bluetooth: sense comptes, sense servidors, sense configuració. Els bots poden ocupar les places buides.
 
-Sense anuncis, sense compres dins l'aplicació, sense recollida de dades. Només avions.
+- RONDES RÀPIDES: guanya el primer que arribi a 3 abatiments o qui vagi davant quan sonin els 3 minuts. Sèries al millor de 5 amb podi per al campió.
+- EL HANGAR: abans de cada ronda, tria una arma (metralladores, antiaeri, bombes, coets, mines, projectils teledirigits) i un giny (nitro, tonell, tro), i gasta punts en millores d'escut, fuselatge, motor i cadència de tir.
+- FULL DE SERVEIS: puja de Cadet a General, guanya medalles i conserva els teus abatiments, ratxes i victòries.
+- 15 AVIONS, 12 PINTURES: del biplà clàssic a un drac, una vespa i un avió de paper. Cada forma dispara el seu propi element - foc, llamp, verí, plasma.
+- TERRENY DESTRUCTIBLE: cinc escenaris, dels gratacels d'una ciutat a un volcà. Esmicola el terra bloc a bloc i amaga't als núvols.
+- SUBMINISTRAMENTS: abat una caixa en ple vol i aconsegueix una arma especial.
+- PÈRDUA I RECUPERACIÓ: deixa que el motor s'aturi, gira l'avió i torna'l a engegar - o toca dos cops el joystick i l'avió ho fa per tu.
+- EL TEU ESTIL: deu temes de hangar, del cartell clàssic al neó arcade.
+- COMANDAMENTS: connecta un comandament i els controls tàctils s'aparten.
 
-Nota: per jugar contra altres cal un segon dispositiu a la mateixa xarxa.
+Sense anuncis, sense compres dins l'app, sense compte. Només avions.
+
+Per jugar a FESTA cal un altre dispositiu Android a prop. Els mòbils Android i els iPhone no juguen junts.

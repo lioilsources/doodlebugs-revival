@@ -1,1 +1,1 @@
-kétfedelű,légiharc,helyi multiplayer,kanapé,arcade,wifi,repülő,lövöldözős,retro,pixel,buli
+kétfedelű,repülő,légiharc,offline,botok,többjátékos,arcade,lövöldözős,retro,pixel,buli

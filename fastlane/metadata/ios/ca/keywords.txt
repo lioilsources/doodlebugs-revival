@@ -1,1 +1,1 @@
-biplà,combat aeri,multijugador local,arcade,wifi,avió,tirador,retro,píxel,festa,versus
+biplà,combat aeri,sense connexió,avions,joc d'avions,arcade,trets,multijugador,retro,píxel,bots

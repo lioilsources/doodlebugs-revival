@@ -1,1 +1,1 @@
-Combates de biplanos en multijugador local. Sin cuentas, anuncios ni rastreo.
+Combates aéreos en biplano contra bots, sin conexión o con amigos. Sin anuncios.

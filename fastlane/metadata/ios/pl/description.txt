@@ -1,14 +1,18 @@
-Weź kumpla, usiądźcie w jednym pokoju i walczcie.
+Dotknij GRAJ i do walki. Sam, wszędzie, nawet offline.
 
-Doodlebugs Revival to zręcznościowa strzelanka z dwupłatowcami z I wojny światowej w lokalnym multiplayerze. Od dwóch do ośmiu urządzeń znajduje się samo: bez kont, serwerów i konfiguracji. Uruchom grę na obu, połączą się w kilka sekund, a niebo wypełni się pociskami smugowymi.
+Doodlebugs Revival to zręcznościowa strzelanka z dwupłatowcami. GRAJ w kilka sekund wysyła cię w powietrze przeciwko botom, które latają, tracą prędkość i walczą jak prawdziwi piloci. Cztery stopnie - Nowicjusz, Pilot, As i Baron - dotrzymują ci kroku: wygrasz, a następna runda będzie trudniejsza; przegrasz, a trochę odpuści.
 
-- SZYBKIE RUNDY: pierwszy do 3 zestrzeleń albo do dzwonka po 3 minutach. Serie do 5 rund z podium dla mistrza.
-- HANGAR: między rundami wybierz nową broń (karabiny maszynowe, artyleria przeciwlotnicza, bomby, rakiety, miny) i wydaj punkty na tarczę, kadłub, silnik i szybkostrzelność.
-- NISZCZONA PANORAMA: każda runda zmienia arenę i ścianę ręcznie malowanych retro billboardów. Rozstrzeliwuj wieże kawałek po kawałku.
-- BONUSY: zestrzelone samoloty zrzucają balony ze zdrowiem, tarczą, naprawą i większymi obrażeniami.
-- KOOPERACJA NA KANAPIE: do 4 pilotów na jednym komputerze z padami i klawiaturą; sterowanie żyroskopem lub dotykiem na telefonach i tabletach.
-- 8-BITOWE SERCE: proceduralna muzyka chiptune, płaska pikselowa grafika i tempo „jeszcze jedna runda".
+Znajomi w pobliżu? Dotknij IMPREZA. iPhone'y i iPady w pobliżu same się znajdą przez Wi-Fi lub Bluetooth: bez kont, bez serwerów, bez konfiguracji. Wolne miejsca mogą zająć boty.
 
-Bez reklam, bez zakupów w aplikacji, bez zbierania danych. Tylko samoloty.
+- SZYBKIE RUNDY: wygrywa pierwszy z 3 zestrzeleniami albo ten, kto prowadzi po 3 minutach. Serie do trzech wygranych rund z podium dla mistrza.
+- HANGAR: przed każdą rundą wybierz broń (karabiny maszynowe, flak, bomby, rakiety, miny, pociski samonaprowadzające), gadżet (nitro, beczka, grom) i wydaj punkty serii na tarczę, kadłub, silnik i szybkostrzelność.
+- PRZEBIEG SŁUŻBY: awansuj od kadeta do generała, zdobywaj medale i zachowaj swoje zestrzelenia, serie i zwycięstwa.
+- 15 SAMOLOTÓW, 12 MALOWAŃ: od klasycznego dwupłatowca po smoka, osę i papierowy samolocik. Każdy kształt strzela własnym żywiołem - ogniem, błyskawicą, jadem, plazmą.
+- ZNISZCZALNY TEREN: pięć aren, od panoramy miasta po wulkan. Rozstrzeliwuj teren kawałek po kawałku i chowaj się w chmurach.
+- ZRZUTY ZAOPATRZENIA: zestrzel skrzynię z nieba i zdobądź broń specjalną.
+- PRZECIĄGNIĘCIE I RATUNEK: pozwól silnikowi zgasnąć, przewróć maszynę i odpal go ponownie - albo stuknij dwa razy w drążek, a samolot zrobi to za ciebie.
+- TWÓJ STYL: dziesięć motywów hangaru, od grafiki plakatowej po neon z salonu gier.
 
-Uwaga: do gry z innymi potrzebne jest drugie urządzenie w tej samej sieci.
+Bez reklam, bez zakupów w aplikacji, bez konta. Tylko samoloty.
+
+Tryb IMPREZA wymaga drugiego iPhone'a lub iPada w pobliżu. iPhone'y i telefony z Androidem nie grają ze sobą.

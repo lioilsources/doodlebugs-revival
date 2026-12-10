@@ -1,36 +1,13 @@
-# Google Play — Doodlebugs Revival 2.12
+# Google Play — Doodlebugs Revival 3.0
 
 Podklady pro Play Console (plán `Prompts/33`). Účet je firemní: AAB jde
 z interního testu rovnou do produkce, uzavřený test s 12 testery neplatí.
-Texty anglicky, první verze jen v angličtině.
+Hra i obchod ve 45 jazycích.
 
-## App name (30)
-Doodlebugs Revival
-
-## Short description (80)
-Local-multiplayer biplane dogfights. No accounts, no ads, no purchases.
-
-## Full description (4000)
-Grab a friend, sit in the same room, and dogfight.
-
-Doodlebugs Revival is a local-multiplayer biplane arcade shooter. Android
-phones on the same Wi-Fi find each other on their own, and without Wi-Fi
-they pair over Bluetooth: no accounts, no servers, no setup. Launch the
-game on both, they pair in seconds, and the sky fills with tracer fire.
-Alone? Tap PRACTICE and fly against a training drone.
-
-- FAST ROUNDS: first to 3 kills or the 3-minute bell. Best-of-5 runs with a podium for the champion.
-- THE HANGAR: before every round, draft a weapon (machine guns, flak, bombs, rockets, mines, homing seekers), pick a gadget (nitro, barrel roll, thunderclap) and spend run points on shield, hull, engine and fire-rate upgrades.
-- 15 PLANES, 12 PAINTS: from the classic biplane to a dragon, a wasp and a paper plane. Every shape fires its own element - fire, lightning, venom, plasma.
-- DESTRUCTIBLE GROUND: five arenas from a city skyline to a volcano. Shoot the terrain apart tile by tile and hide in the clouds.
-- SUPPLY DROPS: shoot a crate out of the sky for a special weapon.
-- STALL AND RECOVER: let the engine die, flip, relight it - or double-tap the stick and the plane does it for you.
-- GAMEPADS: plug in a controller and the touch controls step aside.
-
-No ads, no in-app purchases, no data collection. Just planes.
-
-Playing together needs a second Android device nearby. Android phones and
-iPhones do not play with each other.
+## Texts
+Title, short and full description: `fastlane/metadata/android/<locale>/`
+(en-US source, 45 locales, Play locale codes such as `iw-IL`, `es-419`).
+Limits: `tools/l10n/check_catalogues.py`.
 
 ## Graphics
 - Icon 512×512 PNG, feature graphic 1024×500: `tools/store/fit_screenshots.py --play-art`.

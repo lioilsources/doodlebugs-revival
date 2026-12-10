@@ -113,7 +113,8 @@ def check_store():
         base = META / platform
         if not base.exists():
             continue
-        for loc in sorted(p for p in base.iterdir() if p.is_dir()):
+        # "default" holds deliver's fallback values (URLs) for every locale
+        for loc in sorted(p for p in base.iterdir() if p.is_dir() and p.name != "default"):
             for name, limit in limits.items():
                 f = loc / name
                 if not f.exists():

@@ -1,1 +1,1 @@
-διπλάνο,αερομαχία,τοπικό multiplayer,arcade,wifi,αεροπλάνο,shooter
+διπλάνο,αερομαχία,αεροπλάνα,offline,χωρίς ίντερνετ,arcade,σκοποβολή,τοπικό multiplayer,ρετρό,bots

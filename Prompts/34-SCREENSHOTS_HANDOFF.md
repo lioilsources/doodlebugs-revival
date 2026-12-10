@@ -11,7 +11,7 @@ pustí ho na iPhonu 17 Pro Max a iPadu Pro 13" a hra se sama vyfotí: úvod,
 PRACTICE, záložky hangáru, souboj dvou botů. Syrové snímky jsou
 v `tools/store/out/raw/`, vybrané kopie pro App Store ve
 `fastlane/screenshots/en-US/` (nahrává je workflow `App Store media`,
-texty z `fastlane/metadata/en-US/`). Pódium chybí, potřebuje dva hráče.
+texty z `fastlane/metadata/ios/en-US/`). Pódium chybí, potřebuje dva hráče.
 Simulátor nemá výřez displeje a dotykové ovládání se v něm neukáže.
 
 Ruční postup níže platí pro snímky ze skutečných zařízení.

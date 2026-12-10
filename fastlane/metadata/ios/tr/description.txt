@@ -1,14 +1,18 @@
-Bir arkadaşını al, aynı odada oturun ve savaşın.
+OYNA'ya dokun ve it dalaşına gir. Tek başına, her yerde, internetsiz bile.
 
-Doodlebugs Revival, Birinci Dünya Savaşı çift kanatlı uçaklarıyla yerel çok oyunculu bir arcade nişancı oyunudur. İki ila sekiz cihaz birbirini otomatik bulur: hesap, sunucu veya kurulum yok. Oyunu ikisinde de aç, birkaç saniyede eşleşirler ve gökyüzü iz bırakan mermilerle dolar.
+Doodlebugs Revival, çift kanatlı uçaklarla oynanan bir arcade nişancı oyunudur. OYNA seni saniyeler içinde havaya çıkarır; karşında pilot gibi uçan, perdövitese giren ve dövüşen botlar var. Dört rütbe - Çaylak, Pilot, As ve Baron - sana ayak uydurur: kazanırsan sonraki raunt zorlaşır, kaybedersen yumuşar.
 
-- HIZLI TURLAR: 3 düşürmeye ilk ulaşan ya da 3 dakikalık zil çalana kadar. Şampiyon için podyumlu, 5 turluk seriler.
-- HANGAR: turlar arasında yeni bir silah seç (makineli tüfek, uçaksavar, bomba, roket, mayın) ve puanları kalkan, gövde, motor ve atış hızı geliştirmelerine harca.
-- YIKILABİLİR MANZARA: her tur arena ve elle boyanmış retro reklam panolarından oluşan duvar değişir. Kuleleri parça parça yık.
-- GÜÇ ARTIRICILAR: düşürülen uçaklar can, kalkan, onarım ve fazladan hasar balonları bırakır.
-- KOLTUKTA İŞ BİRLİĞİ: tek bilgisayarda 4 pilota kadar, gamepad ve klavye ile; telefon ve tabletlerde jiroskop veya dokunmatik kontrol.
-- 8 BİT KALP: prosedürel chiptune müzik, düz piksel sanatı ve "bir tur daha" temposu.
+Yakında arkadaşların mı var? PARTİ'ye dokun. Yakındaki iPhone ve iPad'ler Wi-Fi veya Bluetooth üzerinden birbirini kendiliğinden bulur: hesap yok, sunucu yok, kurulum yok. Boş koltukları botlar doldurabilir.
 
-Reklam yok, uygulama içi satın alma yok, veri toplama yok. Sadece uçaklar.
+- HIZLI RAUNTLAR: 3 düşürmeye ilk ulaşan ya da 3 dakikalık zil kazanır. 5 rauntluk serilerin şampiyonu kürsüye çıkar.
+- HANGAR: Her raunttan önce bir silah seç (makineli tüfekler, flak, bombalar, roketler, mayınlar, güdümlü füzeler), bir ekipman al (nitro, fıçı tono, gök gürültüsü) ve seri puanlarını kalkan, gövde, motor ve atış hızı yükseltmelerine harca.
+- HİZMET KAYDI: Harbiyeli'den Generalliğe yüksel, madalya kazan; düşürmelerin, serilerin ve galibiyetlerin kayıtta kalsın.
+- 15 UÇAK, 12 BOYA: Klasik çift kanatlıdan ejderhaya, eşek arısına ve kâğıt uçağa. Her gövde kendi elementini ateşler: ateş, yıldırım, zehir, plazma.
+- YIKILABİLİR ZEMİN: Şehir silüetinden yanardağa beş arena. Araziyi parça parça vurup dağıt ve bulutlarda saklan.
+- İKMAL PAKETLERİ: Gökyüzündeki sandığı vurup düşür, özel bir silah kap.
+- PERDÖVİTES VE KURTARMA: Motor dursun, ters dön, yeniden çalıştır - ya da kumanda çubuğuna iki kez dokun, uçak senin yerine yapsın.
+- GÖRÜNÜMÜNÜ SEÇ: Afiş sanatından arcade neona on hangar teması.
 
-Not: başkalarına karşı oynamak için aynı ağda ikinci bir cihaz gerekir.
+Reklam yok, uygulama içi satın alma yok, hesap yok. Sadece uçaklar.
+
+Parti oyunu için yakında ikinci bir iPhone veya iPad gerekir. iPhone'lar ve Android telefonlar birbiriyle oynayamaz.

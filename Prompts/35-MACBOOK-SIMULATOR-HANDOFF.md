@@ -9,7 +9,7 @@ Na Mac Mini iPad Pro 13" snímal pomalu a nestihl doběhnout.
 - Tag `v2.12.0` je na TestFlightu (build 142) a ve Firebase. Rozeslání skupině
   `alfa` proběhlo ručně, další buildy už půjdou automaticky (PR #69).
 - Snímky App Store jsou ze simulátoru v `fastlane/screenshots/en-US/`
-  (iPhone 6.9" a iPad 13", po 6). Metadata jsou v `fastlane/metadata/en-US/`.
+  (iPhone 6.9" a iPad 13", po 6). Metadata jsou v `fastlane/metadata/ios/en-US/`.
 - Nahrání do ASC dělá workflow `store-media-ios.yml` (lane `ios_store_media`).
   První běh spadl, protože API klíč v secrets je jen pro čtení. Výměnu
   secrets řeší session **Store** s Olinovým OK.

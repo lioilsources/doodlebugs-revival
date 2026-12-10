@@ -1,1 +1,1 @@
-Doppeldecker,Luftkampf,lokaler Multiplayer,Couch,Arcade,WLAN,Flugzeug,Shooter,Retro,Pixel,Party
+doppeldecker,luftkampf,flugzeug,offline,bots,lokaler multiplayer,couch,arcade,shooter,retro,pixel

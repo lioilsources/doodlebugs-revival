@@ -1,1 +1,1 @@
-biplan,luftstrid,lokal flerspelare,soffa,arkad,wifi,flygplan,shooter,retro,pixel,fest,versus
+biplan,luftstrid,flygplan,offline,bottar,multiplayer,soffspel,arkad,skjutspel,retro,pixel,fest

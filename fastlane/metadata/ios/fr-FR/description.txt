@@ -1,14 +1,18 @@
-Prends un ami, installez-vous dans la même pièce et combattez.
+Appuie sur JOUER et lance le combat aérien. Seul, partout, même hors ligne.
 
-Doodlebugs Revival est un jeu d'arcade de biplans de la Première Guerre mondiale en multijoueur local. De deux à huit appareils se trouvent automatiquement : pas de compte, pas de serveur, pas de réglages. Lancez le jeu sur les deux, ils s'associent en quelques secondes et le ciel se remplit de balles traçantes.
+Doodlebugs Revival est un jeu de tir arcade en biplan. JOUER te met en l'air en quelques secondes face à des bots qui volent, décrochent et se battent comme de vrais pilotes. Quatre rangs - Recrue, Pilote, As et Baron - suivent ton rythme : gagne et la manche suivante se corse, perds et elle se calme.
 
-- MANCHES RAPIDES : le premier à 3 victoires ou jusqu'à la cloche des 3 minutes. Séries en 5 manches avec podium pour le champion.
-- LE HANGAR : entre les manches, choisis une nouvelle arme (mitrailleuses, flak, bombes, roquettes, mines) et dépense des points en bouclier, coque, moteur et cadence de tir.
-- HORIZON DESTRUCTIBLE : chaque manche change d'arène et de mur d'affiches rétro peintes à la main. Démolis les tours morceau par morceau.
-- BONUS : les avions abattus lâchent des ballons de santé, bouclier, réparation et dégâts accrus.
-- COOP SUR LE CANAPÉ : jusqu'à 4 pilotes sur un ordinateur avec manettes et clavier ; gyroscope ou tactile sur téléphone et tablette.
-- CŒUR 8 BITS : musique chiptune procédurale, pixel art épuré et rythme « encore une manche ».
+Des amis à côté ? Appuie sur FÊTE. Les iPhone et iPad à proximité se trouvent tout seuls en Wi-Fi ou en Bluetooth : pas de compte, pas de serveur, aucun réglage. Des bots peuvent occuper les places libres.
 
-Sans pub, sans achats intégrés, sans collecte de données. Juste des avions.
+- MANCHES RAPIDES : le premier à 3 victoires aériennes, ou le gong au bout de 3 minutes. Des séries au meilleur des 5 avec un podium pour le champion.
+- LE HANGAR : avant chaque manche, choisis une arme (mitrailleuses, flak, bombes, roquettes, mines, projectiles à tête chercheuse) et un gadget (nitro, tonneau, coup de tonnerre), puis dépense tes points en améliorations de bouclier, fuselage, moteur et cadence de tir.
+- ÉTATS DE SERVICE : grimpe d'Élève officier à Général, gagne des médailles et garde la trace de tes victoires aériennes, séries et manches gagnées.
+- 15 AVIONS, 12 LIVRÉES : du biplan classique au dragon, à la guêpe et à l'avion en papier. Chaque forme tire son propre élément - feu, foudre, venin, plasma.
+- DÉCOR DESTRUCTIBLE : cinq arènes, des gratte-ciel d'une ville à un volcan. Démolis le terrain bloc par bloc et cache-toi dans les nuages.
+- LARGAGES : abats une caisse en plein ciel pour obtenir une arme spéciale.
+- DÉCROCHAGE ET REPRISE : laisse le moteur caler, retourne l'avion, rallume-le - ou touche deux fois le joystick et l'avion le fait pour toi.
+- TON STYLE : dix thèmes de hangar, de l'affiche rétro au néon arcade.
 
-Remarque : pour jouer contre d'autres, il faut un second appareil sur le même réseau.
+Pas de pub, pas d'achats intégrés, pas de compte. Juste des avions.
+
+Le mode FÊTE demande un deuxième iPhone ou iPad à proximité. Les iPhone et les téléphones Android ne jouent pas ensemble.
