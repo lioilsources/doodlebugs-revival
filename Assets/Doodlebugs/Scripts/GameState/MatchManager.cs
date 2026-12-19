@@ -877,7 +877,7 @@ public class MatchManager : MonoBehaviour
         PlayerProfile.PushSoloResult(humanWon);
         PlayerProfile.MarkDirty();
         PlayerProfile.Save();
-        if (to != from) Telemetry.Log("solo_tier_change", ("from", from), ("to", to));
+        if (to != from) Telemetry.Log("solo_tier_change", ("from_tier", from), ("to_tier", to));
     }
 
     // Rank every plane, take each participant's best placement, hand out points.

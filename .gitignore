@@ -148,3 +148,4 @@ tools/store/out/
 
 # Local run logs (tools/store/shoot_simulator.sh)
 /run/
+tools/achievements/out/

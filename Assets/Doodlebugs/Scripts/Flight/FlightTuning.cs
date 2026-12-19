@@ -154,7 +154,7 @@ public static class FlightTuning
         for (int i = 0; i < StickDefaults.Length; i++)
             if (PlayerPrefs.HasKey("flightlab.stick." + i)) SetStick(i, PlayerPrefs.GetFloat("flightlab.stick." + i), false);
         Debug.Log(FlightModel.Describe(Compiled));
-        Telemetry.Log("flight_preset", ("name", Compiled.Name), ("lab_override", Lab != null));
+        Telemetry.Log("flight_preset", ("preset", Compiled.Name), ("lab_override", Lab != null));
     }
 
     // --- Flight Lab --------------------------------------------------------

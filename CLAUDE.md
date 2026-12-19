@@ -15,8 +15,10 @@ planning any feature; it defines phases, KPIs and open decisions D1–D10.
 TestFlight / Firebase App Distribution. Store submission is plan 33. Boot
 shows Home (PLAY / PARTY, `HangarScreen`'s Searching view): PLAY is a solo
 session against combat bots on loopback, PARTY is the LAN / Multipeer
-pairing flow (`Prompts/36-CLAUDE-PLAN-solo-first.md`). No analytics, no
-crash reporting, no Game Center (`Telemetry.cs` only logs). Local state
+pairing flow (`Prompts/36-CLAUDE-PLAN-solo-first.md`). Events go through
+`Telemetry.Log` to UGS Analytics (`Meta/UgsTelemetry.cs`, Prompts/37: anonymous,
+opt-out STATS ON / OFF in Settings; nothing is sent until the UGS project is
+linked). No crash reporting, no Game Center. Local state
 lives in `PlayerProfile` (`Scripts/Meta/PlayerProfile.cs`, `profile.json`
 in persistentDataPath; `ProfileRecorder` adds the local rows at every round
 end). UI strings go through `Loc` (`Scripts/Localization/Loc.cs`, 45

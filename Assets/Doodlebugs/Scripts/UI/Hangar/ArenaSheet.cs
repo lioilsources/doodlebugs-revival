@@ -108,7 +108,7 @@ public class ArenaSheet : MonoBehaviour
             _on.Remove(idx);
         }
         else _on.Add(idx);
-        Telemetry.Log("arena_toggle", ("arena", idx), ("on", _on.Contains(idx)));
+        Telemetry.Log("arena_toggle", ("arena_index", idx), ("on", _on.Contains(idx)));
         BuildTiles();
     }
 

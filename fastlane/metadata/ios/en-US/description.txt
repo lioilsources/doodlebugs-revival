@@ -9,6 +9,6 @@ Doodlebugs Revival is a local-multiplayer WWI biplane arcade shooter. Two to eig
 - COUCH CO-OP: up to 4 pilots on one desktop with gamepads and keyboard; gyro or touch controls on phones and tablets.
 - 8-BIT HEART: procedural chiptune soundtrack, flat pixel art, one-more-round pacing.
 
-No ads, no in-app purchases, no data collection. Just planes.
+No ads, no in-app purchases, no account. Just planes.
 
 Note: playing against others needs a second device on the same network.

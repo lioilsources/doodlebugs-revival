@@ -310,7 +310,7 @@ funnel L1→L5 ≥ 60 %; D1 ≥ 30 %.
   - Povýšení a medaile = událost se 4 kanály (zásada 3): odznak/medaile
     v results sekvenci, zvuk, haptika, text. Názvy hodností a medailí přes
     `Loc` do všech katalogů.
-  - Eventy: `rank_up {rank}`, `medal_earned {id, tier}`,
+  - Eventy: `rank_up {rank}`, `medal_earned {medal, tier}`,
     `service_record_open`.
 - **IAP naostro:** vlastník založí produkty v App Store Connect + Play
   Console (ids v `IAPManager.SkinBundles`), reálné ceny místo placeholderu,
