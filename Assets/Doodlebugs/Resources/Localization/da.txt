@@ -378,3 +378,4 @@ medal.nerve=Nerver af stål
 medal.nerve.desc=Fjender nedkæmpet ved ramning eller presset i jorden: {0}.
 medal.service=Lang tjeneste
 medal.service.desc=Timer i luften: {0}.
+settings.rate_app=BEDØM

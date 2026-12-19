@@ -379,3 +379,4 @@ medal.nerve=Железные нервы
 medal.nerve.desc=Врагов сбито тараном или вогнано в землю: {0}.
 medal.service=Выслуга лет
 medal.service.desc=Часов в воздухе: {0}.
+settings.rate_app=ОЦЕНИТЬ

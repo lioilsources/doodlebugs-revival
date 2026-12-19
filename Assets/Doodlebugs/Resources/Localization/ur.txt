@@ -380,3 +380,4 @@ medal.nerve=آہنی اعصاب
 medal.nerve.desc=ٹکر مار کر یا زمین پر پٹخ کر گرائے گئے دشمن: {0}۔
 medal.service=طویل خدمت
 medal.service.desc=ہوا میں گھنٹے: {0}۔
+settings.rate_app=ریٹنگ دیں

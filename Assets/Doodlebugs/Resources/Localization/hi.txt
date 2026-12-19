@@ -380,3 +380,4 @@ medal.nerve=फ़ौलादी हौसला
 medal.nerve.desc=टक्कर मारकर या ज़मीन पर पटककर गिराए गए दुश्मन: {0}।
 medal.service=दीर्घ सेवा
 medal.service.desc=हवा में घंटे: {0}।
+settings.rate_app=रेटिंग दें

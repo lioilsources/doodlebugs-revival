@@ -378,3 +378,4 @@ medal.nerve=Železni živci
 medal.nerve.desc=Sovražniki, sestreljeni z naletom ali zabiti v tla: {0}.
 medal.service=Dolgoletna služba
 medal.service.desc=Ure v zraku: {0}.
+settings.rate_app=OCENI

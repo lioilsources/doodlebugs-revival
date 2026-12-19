@@ -379,3 +379,4 @@ medal.nerve=Ατσάλινα Νεύρα
 medal.nerve.desc=Εχθροί που έριξες με εμβολισμό ή στο έδαφος: {0}.
 medal.service=Μακρά Υπηρεσία
 medal.service.desc=Ώρες στον αέρα: {0}.
+settings.rate_app=ΑΞΙΟΛΟΓΗΣΗ

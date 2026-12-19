@@ -379,3 +379,4 @@ medal.nerve=강철 배짱
 medal.nerve.desc=들이받거나 땅에 처박아 격추한 적: {0}.
 medal.service=장기 복무
 medal.service.desc=비행 시간(시간): {0}.
+settings.rate_app=평가하기

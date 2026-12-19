@@ -378,3 +378,4 @@ medal.nerve=Rautahermot
 medal.nerve.desc=Rammaamalla tai maahan syöksemällä pudotetut viholliset: {0}.
 medal.service=Pitkä palvelus
 medal.service.desc=Tunnit ilmassa: {0}.
+settings.rate_app=ARVIOI

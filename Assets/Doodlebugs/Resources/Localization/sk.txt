@@ -378,3 +378,4 @@ medal.nerve=Železné nervy
 medal.nerve.desc=Nepriatelia zostrelení nárazom alebo vrazením do zeme: {0}.
 medal.service=Dlhoročná služba
 medal.service.desc=Hodiny vo vzduchu: {0}.
+settings.rate_app=OHODNOTIŤ

@@ -378,3 +378,4 @@ medal.nerve=Vasidegek
 medal.nerve.desc=Ütközéssel vagy földbe döntéssel legyőzött ellenfelek: {0}.
 medal.service=Hosszú szolgálat
 medal.service.desc=Levegőben töltött órák: {0}.
+settings.rate_app=ÉRTÉKELÉS

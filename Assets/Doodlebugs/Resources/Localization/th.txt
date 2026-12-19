@@ -379,3 +379,4 @@ medal.nerve=ใจเหล็ก
 medal.nerve.desc=ข้าศึกที่ล้มด้วยการพุ่งชนหรือกระแทกลงพื้น: {0}
 medal.service=รับราชการยาวนาน
 medal.service.desc=ชั่วโมงบิน: {0}
+settings.rate_app=ให้คะแนน

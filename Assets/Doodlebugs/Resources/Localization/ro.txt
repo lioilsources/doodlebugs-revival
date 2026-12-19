@@ -380,3 +380,4 @@ medal.nerve=Nervi de Oțel
 medal.nerve.desc=Inamici doborâți prin izbire sau trântiți la sol: {0}.
 medal.service=Serviciu Îndelungat
 medal.service.desc=Ore în aer: {0}.
+settings.rate_app=EVALUEAZĂ

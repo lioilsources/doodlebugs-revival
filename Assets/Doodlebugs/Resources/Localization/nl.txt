@@ -378,3 +378,4 @@ medal.nerve=IJzeren zenuwen
 medal.nerve.desc=Vijanden uitgeschakeld door rammen of tegen de grond drukken: {0}.
 medal.service=Lange dienst
 medal.service.desc=Uren in de lucht: {0}.
+settings.rate_app=BEOORDELEN

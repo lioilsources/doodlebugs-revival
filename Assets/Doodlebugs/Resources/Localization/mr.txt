@@ -380,3 +380,4 @@ medal.nerve=पोलादी मज्जातंतू
 medal.nerve.desc=धडक देऊन किंवा जमिनीवर आपटून पाडलेले शत्रू: {0}.
 medal.service=दीर्घ सेवा
 medal.service.desc=हवेतील तास: {0}.
+settings.rate_app=रेटिंग द्या

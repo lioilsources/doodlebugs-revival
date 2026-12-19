@@ -380,3 +380,4 @@ medal.nerve=עצבי ברזל
 medal.nerve.desc=אויבים שהופלו בהתנגשות או בהטחה בקרקע: {0}.
 medal.service=שירות ממושך
 medal.service.desc=שעות באוויר: {0}.
+settings.rate_app=דרגו

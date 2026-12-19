@@ -378,3 +378,4 @@ medal.nerve=Čelični živci
 medal.nerve.desc=Neprijatelji oboreni nabijanjem ili zabijanjem u tlo: {0}.
 medal.service=Dugogodišnja služba
 medal.service.desc=Sati u zraku: {0}.
+settings.rate_app=OCIJENI

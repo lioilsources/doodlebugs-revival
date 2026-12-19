@@ -428,3 +428,4 @@ medal.nerve=Iron Nerve
 medal.nerve.desc=Enemies downed by ramming or slamming them into the ground: {0}.
 medal.service=Long Service
 medal.service.desc=Hours in the air: {0}.
+settings.rate_app=RATE GAME

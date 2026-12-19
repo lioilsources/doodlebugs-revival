@@ -380,3 +380,4 @@ medal.nerve=ఉక్కు గుండె
 medal.nerve.desc=ఢీకొట్టి లేదా నేలకేసి కొట్టి కూల్చిన శత్రువులు: {0}.
 medal.service=దీర్ఘ సేవ
 medal.service.desc=గాలిలో గంటలు: {0}.
+settings.rate_app=రేటింగ్ ఇవ్వండి

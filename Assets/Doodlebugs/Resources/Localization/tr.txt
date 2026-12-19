@@ -379,3 +379,4 @@ medal.nerve=Çelik Sinirler
 medal.nerve.desc=Çarparak ya da yere çakarak düşürülen düşmanlar: {0}.
 medal.service=Uzun Hizmet
 medal.service.desc=Havada geçen saatler: {0}.
+settings.rate_app=DEĞERLENDİR

@@ -123,6 +123,8 @@ Points (Game Center, 1000 max): bronze 10, silver 25, gold 50, wings 10 →
 | `iap_fail` | reason s |
 | `iap_deferred`, `iap_restore` | none |
 | `iap_restore_done` | owned i, delivered i |
+| `review_request` (Prompts/39) | rounds_won i, active_days i, request_count i |
+| `rate_open` (Prompts/39) | none |
 
 UGS adds its own standard events (`gameStarted`, `gameEnded`, `newPlayer`, `clientDevice`) and fields (platform, version, country).
 

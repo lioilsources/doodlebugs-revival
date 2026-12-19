@@ -380,3 +380,4 @@ medal.nerve=இரும்பு நெஞ்சம்
 medal.nerve.desc=மோதியோ தரையில் அடித்தோ வீழ்த்திய எதிரிகள்: {0}.
 medal.service=நீண்ட சேவை
 medal.service.desc=வானில் மணிநேரங்கள்: {0}.
+settings.rate_app=மதிப்பிடு
