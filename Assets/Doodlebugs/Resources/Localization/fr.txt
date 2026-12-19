@@ -376,3 +376,4 @@ medal.nerve=Nerfs d'acier
 medal.nerve.desc=Ennemis abattus en les percutant ou en les écrasant au sol : {0}.
 medal.service=Long service
 medal.service.desc=Heures en vol : {0}.
+settings.rate_app=NOTER

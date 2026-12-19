@@ -378,3 +378,4 @@ medal.nerve=ଲୌହ ସାହସ
 medal.nerve.desc=ଧକ୍କା ଦେଇ କିମ୍ବା ଭୂମିରେ ପଛାଡ଼ି ଭୂପାତିତ ଶତ୍ରୁ: {0}।
 medal.service=ଦୀର୍ଘ ସେବା
 medal.service.desc=ଆକାଶରେ ଘଣ୍ଟା: {0}।
+settings.rate_app=ରେଟିଂ ଦିଅନ୍ତୁ

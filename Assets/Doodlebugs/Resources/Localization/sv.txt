@@ -376,3 +376,4 @@ medal.nerve=Järnnerver
 medal.nerve.desc=Fiender nedkämpade genom att ramma dem eller tvinga ner dem i marken: {0}.
 medal.service=Lång tjänst
 medal.service.desc=Timmar i luften: {0}.
+settings.rate_app=BETYGSÄTT

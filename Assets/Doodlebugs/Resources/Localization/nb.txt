@@ -376,3 +376,4 @@ medal.nerve=Nerver av stål
 medal.nerve.desc=Fiender nedkjempet ved å ramme dem eller presse dem i bakken: {0}.
 medal.service=Lang tjeneste
 medal.service.desc=Timer i lufta: {0}.
+settings.rate_app=VURDER

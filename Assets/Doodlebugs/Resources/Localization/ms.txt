@@ -376,3 +376,4 @@ medal.nerve=Saraf Besi
 medal.nerve.desc=Musuh dijatuhkan dengan merempuh atau menghempasnya ke tanah: {0}.
 medal.service=Khidmat Lama
 medal.service.desc=Jam di udara: {0}.
+settings.rate_app=BERI PENILAIAN

@@ -227,6 +227,9 @@ public class ProfileRecorder : MonoBehaviour
 
         Telemetry.Log("service_points", ("points", points), ("total", profile.record.points), ("rank", profile.record.rank));
         if (awards.Count > 0) StartCoroutine(Announce(awards));
+        // A win with no medal to announce: the moment to ask for a rating
+        // (Prompts/39). A medal popup would sit under the system dialog.
+        else if (won) StoreReview.OnRoundWon();
     }
 
     // --- service record (Prompts/38) ------------------------------------------------

@@ -378,3 +378,4 @@ medal.nerve=લોખંડી હિંમત
 medal.nerve.desc=ટક્કર મારીને કે જમીન પર પછાડીને પાડેલા દુશ્મન: {0}.
 medal.service=દીર્ઘ સેવા
 medal.service.desc=હવામાં કલાક: {0}.
+settings.rate_app=રેટિંગ આપો

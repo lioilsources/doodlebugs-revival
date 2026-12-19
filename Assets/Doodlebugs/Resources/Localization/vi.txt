@@ -377,3 +377,4 @@ medal.nerve=Thần kinh thép
 medal.nerve.desc=Địch bị hạ do đâm va hoặc ép xuống đất: {0}.
 medal.service=Phục vụ lâu năm
 medal.service.desc=Số giờ bay: {0}.
+settings.rate_app=ĐÁNH GIÁ

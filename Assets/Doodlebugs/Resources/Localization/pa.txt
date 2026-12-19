@@ -378,3 +378,4 @@ medal.nerve=ਫ਼ੌਲਾਦੀ ਹੌਸਲਾ
 medal.nerve.desc=ਟੱਕਰ ਮਾਰ ਕੇ ਜਾਂ ਜ਼ਮੀਨ 'ਤੇ ਪਟਕ ਕੇ ਡੇਗੇ ਦੁਸ਼ਮਣ: {0}।
 medal.service=ਲੰਬੀ ਸੇਵਾ
 medal.service.desc=ਹਵਾ ਵਿੱਚ ਘੰਟੇ: {0}।
+settings.rate_app=ਰੇਟਿੰਗ ਦਿਓ
