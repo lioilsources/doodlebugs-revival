@@ -164,6 +164,23 @@ public class PlayerController : NetworkBehaviour, IDamagable
         NetworkVariableReadPermission.Everyone,
         NetworkVariableWritePermission.Server);
 
+    /// <summary>The owner's service rank (Prompts/38), -1 = unknown (bots, and
+    /// until the owner publishes it). Cosmetic only, so owner-write is fine:
+    /// a forged rank buys nothing (ROADMAP §3.4).</summary>
+    public NetworkVariable<sbyte> NetRank = new NetworkVariable<sbyte>(-1,
+        NetworkVariableReadPermission.Everyone,
+        NetworkVariableWritePermission.Owner);
+
+    /// <summary>Writes the local profile's rank to every human plane this
+    /// device owns. Called on spawn and after a round's record is evaluated.</summary>
+    public static void PublishLocalRank()
+    {
+        sbyte rank = (sbyte)Mathf.Clamp(PlayerProfile.Current.record.rank, 0, ServiceRecord.RankCount - 1);
+        foreach (var p in All)
+            if (p != null && p.IsSpawned && p.IsOwner && !p.IsBot && p.NetRank.Value != rank)
+                p.NetRank.Value = rank;
+    }
+
     /// <summary>Every spawned plane on this peer (humans and bots), for the
     /// bot brain's sensing and the HUD - no FindObjectsByType per tick.</summary>
     public static readonly System.Collections.Generic.List<PlayerController> All =
@@ -449,6 +466,7 @@ public class PlayerController : NetworkBehaviour, IDamagable
         // the bot, which was named by ServerSetBotIdentity before this ran
         netPlayerName.Value = new Unity.Collections.FixedString64Bytes(IsBot ? BotDisplayName : GetDeviceDisplayName());
         Debug.Log($"[PlayerController] Set player name to: {netPlayerName.Value}");
+        if (!IsBot) PublishLocalRank();   // Prompts/38: others see this pilot's insignia
 
         speed = defaultSpeed;
         engineOff = false;

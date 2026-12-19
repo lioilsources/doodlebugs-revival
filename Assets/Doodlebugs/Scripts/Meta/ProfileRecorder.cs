@@ -224,6 +224,7 @@ public class ProfileRecorder : MonoBehaviour
         PlayerProfile.MarkDirty();
         var awards = ServiceRecord.Evaluate(profile);
         PlayerProfile.Save();
+        PlayerController.PublishLocalRank();   // party sees a promotion in the next hangar
 
         Telemetry.Log("service_points", ("points", points), ("total", profile.record.points), ("rank", profile.record.rank));
         if (awards.Count > 0) StartCoroutine(Announce(awards));
