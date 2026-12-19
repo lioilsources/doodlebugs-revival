@@ -377,3 +377,4 @@ medal.nerve=鋼鐵神經
 medal.nerve.desc=透過衝撞或撞向地面擊落的敵機：{0}。
 medal.service=長期服役
 medal.service.desc=飛行小時數：{0}。
+settings.rate_app=評分

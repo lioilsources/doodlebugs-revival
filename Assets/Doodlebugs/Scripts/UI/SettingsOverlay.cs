@@ -6,7 +6,8 @@ using UnityEngine.UI;
 /// the phone-first MenuCanvas (Prompts/30). CONTROLS: POINT / RATE / GYRO
 /// (Prompts/28 D4) with RECENTER for gyro. Phase 2's shake / music / SFX /
 /// haptics rows belong here. Five taps on the title open the Flight Lab.
-/// THEME opens the UI theme picker (Prompts/31).
+/// THEME opens the UI theme picker (Prompts/31). RATE opens the store page
+/// (Prompts/39, mobile builds only).
 /// </summary>
 public class SettingsOverlay : MonoBehaviour
 {
@@ -91,7 +92,9 @@ public class SettingsOverlay : MonoBehaviour
 
         var card = Ui.Card(_panel.transform, "Card", UiTheme.Paper);
         _card = card.Root;
-        Ui.Place(card.Root, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(560f, 320f));
+        // RATE (Prompts/39) takes a row of its own above CLOSE on store builds.
+        bool rate = StoreReview.HasStorePage;
+        Ui.Place(card.Root, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(560f, rate ? 380f : 320f));
         var face = card.Face.transform;
 
         var title = Ui.Text(face, "Title", Loc.T("hangar.settings"), UiTheme.Display, UiTheme.SizeTitle, UiTheme.Ink);
@@ -156,6 +159,12 @@ public class SettingsOverlay : MonoBehaviour
         var close = Ui.BigButton(face, "Close", Loc.T("common.close"), UiTheme.Confirm, Close);
         close.Label.fontSize = 22;
         Ui.Place(close.Panel.Root, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-18f, 18f), new Vector2(150f, 48f));
+        if (rate)
+        {
+            var rateApp = Ui.BigButton(face, "RateApp", Loc.T("settings.rate_app"), UiTheme.Gadget, StoreReview.OpenStorePage);
+            rateApp.Label.fontSize = 20;
+            Ui.Place(rateApp.Panel.Root, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-18f, 74f), new Vector2(150f, 48f));
+        }
         UiAudit.Check(_panel.transform);
     }
 

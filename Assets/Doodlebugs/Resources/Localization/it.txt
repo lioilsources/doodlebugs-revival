@@ -376,3 +376,4 @@ medal.nerve=Nervi d'acciaio
 medal.nerve.desc=Nemici abbattuti speronandoli o schiantandoli al suolo: {0}.
 medal.service=Lungo servizio
 medal.service.desc=Ore in volo: {0}.
+settings.rate_app=VALUTA

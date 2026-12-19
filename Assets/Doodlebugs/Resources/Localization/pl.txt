@@ -376,3 +376,4 @@ medal.nerve=Żelazne nerwy
 medal.nerve.desc=Wrogowie strąceni taranem lub wbici w ziemię: {0}.
 medal.service=Długoletnia służba
 medal.service.desc=Godziny w powietrzu: {0}.
+settings.rate_app=OCEŃ

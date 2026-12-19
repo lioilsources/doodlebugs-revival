@@ -376,3 +376,4 @@ medal.nerve=Eiserne Nerven
 medal.nerve.desc=Gegner, durch Rammen oder in den Boden gedrängt erledigt: {0}.
 medal.service=Lange Dienstzeit
 medal.service.desc=Stunden in der Luft: {0}.
+settings.rate_app=BEWERTEN

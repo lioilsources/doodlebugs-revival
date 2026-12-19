@@ -376,3 +376,4 @@ medal.nerve=Nervis d'acer
 medal.nerve.desc=Enemics abatuts envestint-los o estavellant-los contra el terra: {0}.
 medal.service=Servei llarg
 medal.service.desc=Hores a l'aire: {0}.
+settings.rate_app=VALORA

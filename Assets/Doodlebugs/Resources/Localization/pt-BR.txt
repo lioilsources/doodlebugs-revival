@@ -376,3 +376,4 @@ medal.nerve=Nervos de aço
 medal.nerve.desc=Inimigos abatidos por abalroamento ou jogados no chão: {0}.
 medal.service=Serviço longo
 medal.service.desc=Horas no ar: {0}.
+settings.rate_app=AVALIAR

@@ -377,3 +377,4 @@ medal.nerve=鉄の度胸
 medal.nerve.desc=体当たりや地面への叩きつけで倒した敵: {0}。
 medal.service=永年勤続
 medal.service.desc=飛行時間数: {0}。
+settings.rate_app=評価する

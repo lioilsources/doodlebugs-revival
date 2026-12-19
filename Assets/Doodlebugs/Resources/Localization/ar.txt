@@ -378,3 +378,4 @@ medal.nerve=أعصاب حديدية
 medal.nerve.desc=أعداء أُسقطوا بالصدم أو بالارتطام بالأرض: {0}.
 medal.service=الخدمة الطويلة
 medal.service.desc=ساعات في الجو: {0}.
+settings.rate_app=قيّم اللعبة

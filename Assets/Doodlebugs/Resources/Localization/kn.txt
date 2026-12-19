@@ -378,3 +378,4 @@ medal.nerve=ಉಕ್ಕಿನ ಧೈರ್ಯ
 medal.nerve.desc=ಡಿಕ್ಕಿ ಹೊಡೆದು ಅಥವಾ ನೆಲಕ್ಕೆ ಅಪ್ಪಳಿಸಿ ಉರುಳಿಸಿದ ಶತ್ರುಗಳು: {0}.
 medal.service=ದೀರ್ಘ ಸೇವೆ
 medal.service.desc=ಆಕಾಶದಲ್ಲಿ ಗಂಟೆಗಳು: {0}.
+settings.rate_app=ರೇಟಿಂಗ್ ನೀಡಿ

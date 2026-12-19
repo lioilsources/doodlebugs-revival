@@ -80,6 +80,23 @@ public static class PlayerProfile
         public List<int> lastResults = new List<int>();
     }
 
+    /// <summary>Store rating request state (Prompts/39, <see cref="StoreReview"/>).</summary>
+    [Serializable]
+    public class Review
+    {
+        /// <summary>Unix seconds (UTC); 0 = not stamped yet.</summary>
+        public long installedAt;
+        public int activeDays;
+        /// <summary>Local calendar day number of the last active day.</summary>
+        public int lastActiveDay;
+        public string version;
+        public int versionActiveDays;
+        /// <summary>Unix seconds of the last logged exception; 0 = none.</summary>
+        public long lastErrorAt;
+        /// <summary>Unix seconds of every request sent.</summary>
+        public List<long> requests = new List<long>();
+    }
+
     [Serializable]
     public class Data
     {
@@ -88,6 +105,7 @@ public static class PlayerProfile
         public Settings settings = new Settings();
         public Solo solo = new Solo();
         public Record record = new Record();
+        public Review review = new Review();
         /// <summary>Unix seconds (UTC) of the first finished round; 0 = none yet.
         /// Gates analytics start and, later, permission prompts.</summary>
         public long firstSuccessAt;
@@ -240,6 +258,8 @@ public static class PlayerProfile
         data.solo.lastResults ??= new List<int>();
         data.record ??= new Record();
         data.record.medals ??= new List<MedalState>();
+        data.review ??= new Review();
+        data.review.requests ??= new List<long>();
         if (data.stats.botKills == null || data.stats.botKills.Length != BotTier.Count)
         {
             var kills = new int[BotTier.Count];

@@ -378,3 +378,4 @@ medal.nerve=ഉരുക്കുമനസ്സ്
 medal.nerve.desc=ഇടിച്ചോ നിലത്തടിച്ചോ വീഴ്ത്തിയ ശത്രുക്കൾ: {0}.
 medal.service=ദീർഘസേവനം
 medal.service.desc=ആകാശത്തെ മണിക്കൂറുകൾ: {0}.
+settings.rate_app=റേറ്റ് ചെയ്യുക

@@ -378,3 +378,4 @@ medal.nerve=ইস্পাত স্নায়ু
 medal.nerve.desc=ধাক্কা মেরে বা মাটিতে আছড়ে ফেলা শত্রু: {0}।
 medal.service=দীর্ঘ সেবা
 medal.service.desc=আকাশে ঘণ্টা: {0}।
+settings.rate_app=রেটিং দিন
