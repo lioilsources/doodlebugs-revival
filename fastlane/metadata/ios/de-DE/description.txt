@@ -9,6 +9,6 @@ Doodlebugs Revival ist ein Arcade-Shooter mit Doppeldeckern aus dem Ersten Weltk
 - COUCH-KOOP: bis zu 4 Piloten an einem Rechner mit Gamepads und Tastatur; Gyro- oder Touch-Steuerung auf Smartphone und Tablet.
 - 8-BIT-HERZ: prozedurale Chiptune-Musik, flache Pixelgrafik und das Tempo von „noch eine Runde“.
 
-Keine Werbung, keine In-App-Käufe, keine Datenerhebung. Nur Flugzeuge.
+Keine Werbung. Nur Flugzeuge.
 
 Hinweis: Für Duelle gegen andere brauchst du ein zweites Gerät im selben Netzwerk.

@@ -9,6 +9,6 @@ Doodlebugs Revival è un arcade di biplani della Prima guerra mondiale in multip
 - COOP SUL DIVANO: fino a 4 piloti su un computer con gamepad e tastiera; giroscopio o comandi touch su telefoni e tablet.
 - CUORE A 8 BIT: colonna sonora chiptune procedurale, pixel art piatta e il ritmo del "ancora un round".
 
-Niente pubblicità, niente acquisti in-app, niente raccolta dati. Solo aerei.
+Niente pubblicità. Solo aerei.
 
 Nota: per giocare contro altri serve un secondo dispositivo sulla stessa rete.

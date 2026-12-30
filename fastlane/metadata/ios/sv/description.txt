@@ -9,6 +9,6 @@ Doodlebugs Revival är en arkadshooter med biplan från första världskriget f�
 - SOFFSAMARBETE: upp till 4 piloter på en dator med handkontroller och tangentbord; gyro eller touch på mobil och surfplatta.
 - 8-BITARSHJÄRTA: procedurell chiptune-musik, platt pixelgrafik och tempot "bara en runda till".
 
-Ingen reklam, inga köp i appen, ingen datainsamling. Bara flygplan.
+Ingen reklam. Bara flygplan.
 
 Obs: för att spela mot andra behöver du en andra enhet i samma nätverk.
