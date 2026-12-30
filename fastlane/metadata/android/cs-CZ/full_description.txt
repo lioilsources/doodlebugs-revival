@@ -9,6 +9,6 @@ Doodlebugs Revival je arkádová střílečka s dvouplošníky z první světov�
 - GAUČOVÉ KO-OP: až 4 piloti na jednom počítači s gamepady a klávesnicí; na telefonech a tabletech gyroskop nebo dotykové ovládání.
 - 8BITOVÉ SRDCE: procedurální chiptune hudba, ploché pixel art, tempo „ještě jedno kolo“.
 
-Bez reklam, bez nákupů v aplikaci, bez sběru dat. Jen letadla.
+Bez reklam. Jen letadla.
 
 Poznámka: hra proti ostatním potřebuje druhé zařízení ve stejné síti.

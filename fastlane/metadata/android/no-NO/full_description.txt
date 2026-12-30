@@ -9,6 +9,6 @@ Doodlebugs Revival er en arkadeskyter med biplan fra første verdenskrig for lok
 - SOFA-SAMSPILL: opptil 4 piloter på én datamaskin med spillkontrollere og tastatur; gyro eller berøring på mobil og nettbrett.
 - 8-BITS HJERTE: prosedyrebasert chiptune-musikk, flat pikselkunst og «bare én runde til»-tempo.
 
-Ingen reklame, ingen kjøp i appen, ingen datainnsamling. Bare fly.
+Ingen reklame. Bare fly.
 
 Merk: for å spille mot andre trenger du en ekstra enhet på samme nettverk.

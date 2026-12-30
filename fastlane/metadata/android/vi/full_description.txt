@@ -9,6 +9,6 @@ Doodlebugs Revival là game arcade bắn súng máy bay hai tầng cánh Thế c
 - CO-OP TRÊN SOFA: tối đa 4 phi công trên một máy tính với tay cầm và bàn phím; điều khiển bằng con quay hoặc cảm ứng trên điện thoại và máy tính bảng.
 - TRÁI TIM 8-BIT: nhạc chiptune tạo tự động, đồ họa pixel phẳng và nhịp "thêm một vòng nữa".
 
-Không quảng cáo, không mua trong ứng dụng, không thu thập dữ liệu. Chỉ có máy bay.
+Không quảng cáo. Chỉ có máy bay.
 
 Lưu ý: để chơi với người khác cần thiết bị thứ hai trong cùng mạng.
