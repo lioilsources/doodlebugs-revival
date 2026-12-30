@@ -9,6 +9,6 @@ Doodlebugs Revival je arkadna pucačina s dvokrilcima iz Prvog svjetskog rata za
 - KAUČ KOOP: do 4 pilota na jednom računalu s gamepadovima i tipkovnicom; žiroskop ili dodir na mobitelima i tabletima.
 - 8-BITNO SRCE: proceduralna chiptune glazba, plosnata pixel grafika i ritam "još jedna runda".
 
-Bez reklama, bez kupnji u aplikaciji, bez prikupljanja podataka. Samo avioni.
+Bez reklama. Samo avioni.
 
 Napomena: za igru protiv drugih treba ti drugi uređaj na istoj mreži.

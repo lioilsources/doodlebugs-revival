@@ -9,6 +9,6 @@ Doodlebugs Revival on ensimmäisen maailmansodan kaksitasoilla pelattava arcade-
 - SOHVAYHTEISPELI: jopa 4 lentäjää yhdellä tietokoneella ohjaimilla ja näppäimistöllä; kallistus- tai kosketusohjaus puhelimilla ja tableteilla.
 - 8-BITTINEN SYDÄN: proseduraalinen chiptune-musiikki, litteä pikselitaide ja "vielä yksi kierros" -rytmi.
 
-Ei mainoksia, ei sovelluksensisäisiä ostoksia, ei tietojen keräystä. Vain lentokoneita.
+Ei mainoksia. Vain lentokoneita.
 
 Huom: toisia vastaan pelaaminen vaatii toisen laitteen samassa verkossa.
