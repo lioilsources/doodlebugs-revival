@@ -10,7 +10,21 @@ Stav řádků: `[ ]` neplánováno v detailu · `[plan]` má plán v Prompts ·
 
 ---
 
-## 0. Kde jsme (2026-09-11)
+## 0a. Aktuální stav (2026-12-31, ověřeno proti `main` a tagu v2.14.0)
+
+- **Hotovo:** fáze 0 (UGS Analytics napojená a projekt propojen, Cloud Diagnostics zapnuté 9. 12.,
+  `PlayerProfile`, `UiTween`), fáze 1 (PLAY proti botům, boti v LAN, v2.12.0), lokalizace do 45 jazyků
+  (v2.14.0, PR #57), motivy UI, letový model, arzenál, hangár (plány 28–32), žádost o hodnocení
+  (`Meta/StoreReview.cs`, plán 39, na zařízení neověřeno), služební záznam vlna 1 + 1b (plán 38).
+- **Zbývá:** kampaň a saga mapa (fáze 3: `LevelDef` v kódu není), Scrap/sbírka/IAP naostro (fáze 4),
+  denní odměny, notifikace, cloud save (fáze 5), Game Center / Play Games (plán 38 vlna 2, plán 37 kroky 1–8
+  v konzolích), sdílecí karta, haptický plugin a CameraShake z fáze 2 (v kódu nenalezeny), video a screenshoty
+  do obchodů (plán 34/35).
+- Podání do obchodů (plán 33): kód hotový, texty obchodů opravovány ještě 30. 12. (#80–#82); zda je
+  appka v review, z repa nejde ověřit.
+- Sekce 0 níže je historický snímek z 11. 9. 2026.
+
+## 0. Kde jsme (2026-09-11, historický snímek)
 
 Fakta z repa, ne z paměti:
 
@@ -116,7 +130,7 @@ Platí od teď pro každý plán i PR (zrcadleno v CLAUDE.md):
 
 ## 4. Fáze
 
-### Fáze 0 — Základna a data (v2.9) `[ ]` · ~1–2 týdny
+### Fáze 0 — Základna a data (v2.9) `[done v2.14]` · ~1–2 týdny
 
 **Cíl:** umět měřit a ukládat, než se začne cokoli stavět. Beta na TestFlight
 v externí skupině.
@@ -149,7 +163,7 @@ v externí skupině.
 
 ---
 
-### Fáze 1 — Solo-first: bitva proti botům (v3.0) `[wip]` · ~3 týdny
+### Fáze 1 — Solo-first: bitva proti botům (v3.0) `[done v2.12]` (podání do obchodů: neověřeno) · ~3 týdny
 
 Plán: `Prompts/36-CLAUDE-PLAN-solo-first.md`. WP2–WP6 přeneseny na `main`
 jako větev `feat/solo-first` (2026-11-22), zatím jen anglicky; lokalizace
@@ -200,7 +214,7 @@ zkušenému hráči (z `round_end`); App Review projde.
 
 ---
 
-### Fáze 2 — Juice (v3.1) `[ ]` · ~2 týdny
+### Fáze 2 — Juice (v3.1) `[wip]` (UiTween a bannery/callouty jsou, CameraShake a nativní haptika v kódu ne) · ~2 týdny
 
 **Cíl:** každý tap a každý zásah má váhu. Toto je „Candy Crush feel“ v
 nejužším smyslu.
@@ -278,7 +292,7 @@ funnel L1→L5 ≥ 60 %; D1 ≥ 30 %.
 
 ---
 
-### Fáze 4 — Meta ekonomika, sbírka, obchod (v3.3) `[ ]` · ~3 týdny
+### Fáze 4 — Meta ekonomika, sbírka, obchod (v3.3) `[wip]` (jen služební záznam) · ~3 týdny
 
 **Cíl:** obsah, který už existuje, se stane odměnou.
 
@@ -350,7 +364,7 @@ peníze“ prošel; store listing už neslibuje „no IAP“.
 
 ---
 
-### Fáze 6 — Sociální vrstva a store presence (v3.5, průběžně od fáze 1) `[ ]`
+### Fáze 6 — Sociální vrstva a store presence (v3.5, průběžně od fáze 1) `[wip]` (hotová lokalizace 45 jazyků a review prompt; Game Center, share card, video zbývají)
 
 **Práce**
 - **Game Center / Play Games:** tichý login, leaderboardy (hvězdy kampaně,
@@ -401,11 +415,15 @@ Tři plány mimo pořadí fází; implementovány najednou (28 celý, 29 vlny 1�
 | `Prompts/30` — hangár a vizuál | MenuCanvas pro telefon, směr „Sky Poster“, velké karty výběru, hangár ven z `GameHUD`; dodá tween util fáze 0 | 0, 2, 4 |
 | `Prompts/32` — LEAN, hybridní ovládání `[wip]` | páka řídí, švih telefonem do zatáčky přidá až 15 % rychlosti zatáčení; měří se pohyb, ne poloha; přepínač nad POINT a RATE | 1 (ovládání), 2 (juice) |
 | `Prompts/31` — motivy rozhraní `[wip]` | deset kabátů hangáru (70. až 30. léta, vesmír, džungle, utopie) nad stejným rozložením; `UiTheme` řízený daty, výběr v nastavení, výtvarné podklady ze schnellu a Qwen-Image | 2, 4 (kosmetika) |
-| `Prompts/33` — podání na obchody `[wip]` | opravy z revize kódu před první veřejnou verzí (ztráta hostitele, respawn, střely bez životnosti, zamčené barvy), tlačítko PRACTICE, AAB pro Google Play, podklady pro oba obchody; sólo režim z PR #58–#63 zůstává na další verzi | 1 (podání), 6 (store) |
+| `Prompts/33` — podání na obchody `[wip]` (WP0–5 implementováno) | opravy z revize kódu před první veřejnou verzí (ztráta hostitele, respawn, střely bez životnosti, zamčené barvy), tlačítko PRACTICE, AAB pro Google Play, podklady pro oba obchody; sólo režim z PR #58–#63 zůstává na další verzi | 1 (podání), 6 (store) |
+| `Prompts/36` — solo-first `[done v2.12]` | PLAY, boti, party flow | 1 |
+| `Prompts/37` — telemetrie UGS `[wip]` | Analytics, Cloud Diagnostics, kroky 1–8 v konzolích | 0, 5, 6 |
+| `Prompts/38` — služební záznam `[wip]` | hodnosti, medaile, statistiky; vlna 2–3 čekají na konzole | 4, 6 |
+| `Prompts/39` — žádost o hodnocení `[wip]` | `ol1n_liveops` pravidla v Unity, RATE v Nastavení | 6 |
 
 ---
 
-## 5. Časová osa
+## 5. Časová osa (historické, z 11. 9. 2026; skutečnost viz §0a)
 
 Při nárazovém tempu; každá fáze je samostatně vydatelná.
 
