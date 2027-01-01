@@ -18,7 +18,7 @@ namespace Doodlebugs.Network
     /// <summary>
     /// Which local-coop discovery/transport stack is in use.
     ///   Lan       — UDP broadcast + UnityTransport (same Wi-Fi). Default.
-    ///   NativeP2P — iOS Multipeer / Android Nearby fallback used on mobile data.
+    ///   NativeP2P — iOS Multipeer / Android Nearby, used on Android without a LAN.
     /// </summary>
     public enum LocalCoopMode
     {
@@ -127,20 +127,26 @@ namespace Doodlebugs.Network
         // production even after the user accepts the local-network prompt.
         // Multipeer needs no entitlement and covers Wi-Fi, peer-to-peer Wi-Fi
         // and Bluetooth. Costs: 8-player cap and no iOS↔desktop LAN cross-play.
-        // Android keeps the old behaviour: broadcast works there (with the
-        // MulticastLock), so carrier data remains the only Nearby trigger.
+        // Android pairs over the LAN when it has one: broadcast works there (with
+        // the MulticastLock). Everything else goes over Nearby: carrier data, and
+        // no network at all (airplane mode, no signal). A phone that hosts a
+        // hotspot without data is also "not reachable" but does have a LAN.
         private LocalCoopMode DetermineMode()
         {
             if (Application.platform == RuntimePlatform.IPhonePlayer)
             {
                 return LocalCoopMode.NativeP2P;
             }
-            if (IsMobile &&
-                Application.internetReachability == NetworkReachability.ReachableViaCarrierDataNetwork)
+            if (!IsMobile) return LocalCoopMode.Lan;
+            switch (Application.internetReachability)
             {
-                return LocalCoopMode.NativeP2P;
+                case NetworkReachability.ReachableViaCarrierDataNetwork:
+                    return LocalCoopMode.NativeP2P;
+                case NetworkReachability.NotReachable:
+                    return NetworkDiscovery.HasLanAddress() ? LocalCoopMode.Lan : LocalCoopMode.NativeP2P;
+                default:
+                    return LocalCoopMode.Lan;
             }
-            return LocalCoopMode.Lan;
         }
 
         private void Awake()
