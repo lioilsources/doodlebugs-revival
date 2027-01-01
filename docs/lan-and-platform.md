@@ -25,4 +25,5 @@ Sekce LAN Discovery / Platform Notes z CLAUDE.md.
   the local-network prompt.
 - **Android:** `NetworkDiscovery` acquires a `WifiManager.MulticastLock` while
   listening (many devices drop inbound broadcasts without it) and releases it after.
-
+- **Android transport** (`ConnectionManager.DetermineMode`): Wi-Fi or own hotspot → LAN; carrier
+  data or no network at all (airplane mode, no signal) → Nearby. The choice is made when PARTY starts.

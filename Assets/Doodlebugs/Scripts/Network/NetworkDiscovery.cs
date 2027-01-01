@@ -376,6 +376,42 @@ namespace Doodlebugs.Network
 
         #region Utility
 
+        // Android interfaces that are never a LAN: Wi-Fi Direct groups (Nearby
+        // leaves them behind) and the modem, which keeps a private address for
+        // VoLTE even with mobile data off.
+        private static readonly string[] NotLanPrefixes = { "p2p", "rmnet", "v4-rmnet", "r_rmnet", "ccmni", "pdp" };
+
+        /// <summary>True when a LAN interface carries a private IPv4 address, such
+        /// as Wi-Fi without internet or this phone's own hotspot.</summary>
+        public static bool HasLanAddress()
+        {
+            try
+            {
+                foreach (var nic in NetworkInterface.GetAllNetworkInterfaces())
+                {
+                    if (nic.OperationalStatus == OperationalStatus.Down) continue;
+                    if (nic.NetworkInterfaceType == NetworkInterfaceType.Loopback) continue;
+                    if (Array.Exists(NotLanPrefixes,
+                            p => nic.Name.StartsWith(p, StringComparison.OrdinalIgnoreCase))) continue;
+                    foreach (var address in nic.GetIPProperties().UnicastAddresses)
+                    {
+                        if (address.Address.AddressFamily != AddressFamily.InterNetwork) continue;
+                        byte[] b = address.Address.GetAddressBytes();
+                        if (b[0] == 10 || (b[0] == 172 && b[1] >= 16 && b[1] <= 31) ||
+                            (b[0] == 192 && b[1] == 168))
+                        {
+                            return true;
+                        }
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                Debug.LogWarning($"[NetworkDiscovery] LAN check failed: {e.Message}");
+            }
+            return false;
+        }
+
         private string GetLocalIPAddress()
         {
             // 1) Route-based trick - works whenever a default route exists
